@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ACB9024",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            45,
+            3
+        ],
+        "bottom-right": [
+            44,
+            19
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000566/lr-004.png",
+    "imageHeight": 22,
+    "imageWidth": 48
+}

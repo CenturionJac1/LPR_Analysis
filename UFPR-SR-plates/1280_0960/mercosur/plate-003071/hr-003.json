@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AKA8E30",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            74,
+            3
+        ],
+        "bottom-right": [
+            75,
+            32
+        ],
+        "bottom-left": [
+            3,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003071/hr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 78
+}

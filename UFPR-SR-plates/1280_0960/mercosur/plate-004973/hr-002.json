@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GGH9B36",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            72,
+            6
+        ],
+        "bottom-right": [
+            70,
+            33
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004973/hr-002.png",
+    "imageHeight": 36,
+    "imageWidth": 75
+}

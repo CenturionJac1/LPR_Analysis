@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EZF7J74",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            33,
+            2
+        ],
+        "bottom-right": [
+            33,
+            14
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004075/lr-002.png",
+    "imageHeight": 17,
+    "imageWidth": 36
+}

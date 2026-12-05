@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AQU9039",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            54,
+            2
+        ],
+        "bottom-right": [
+            53,
+            25
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000983/hr-003.png",
+    "imageHeight": 29,
+    "imageWidth": 57
+}

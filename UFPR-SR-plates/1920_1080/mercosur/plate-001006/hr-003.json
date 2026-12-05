@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFA5C26",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            95,
+            5
+        ],
+        "bottom-right": [
+            94,
+            33
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001006/hr-003.png",
+    "imageHeight": 36,
+    "imageWidth": 98
+}

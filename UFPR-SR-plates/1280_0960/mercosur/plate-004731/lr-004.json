@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZK6C92",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            33,
+            4
+        ],
+        "bottom-right": [
+            33,
+            17
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004731/lr-004.png",
+    "imageHeight": 20,
+    "imageWidth": 36
+}

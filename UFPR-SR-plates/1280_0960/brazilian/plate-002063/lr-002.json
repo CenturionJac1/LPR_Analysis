@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OPZ5759",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            37,
+            3
+        ],
+        "bottom-right": [
+            36,
+            22
+        ],
+        "bottom-left": [
+            2,
+            20
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002063/lr-002.png",
+    "imageHeight": 25,
+    "imageWidth": 40
+}

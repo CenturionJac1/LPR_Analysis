@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PDM2B40",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            41,
+            6
+        ],
+        "bottom-right": [
+            39,
+            21
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003701/lr-002.png",
+    "imageHeight": 24,
+    "imageWidth": 44
+}

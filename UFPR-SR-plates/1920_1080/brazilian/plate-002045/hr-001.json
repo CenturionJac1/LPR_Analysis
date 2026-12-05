@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ARE5211",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            89,
+            2
+        ],
+        "bottom-right": [
+            90,
+            34
+        ],
+        "bottom-left": [
+            3,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002045/hr-001.png",
+    "imageHeight": 38,
+    "imageWidth": 93
+}

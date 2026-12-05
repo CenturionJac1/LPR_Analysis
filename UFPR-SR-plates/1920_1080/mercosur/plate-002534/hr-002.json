@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "MTY7F38",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            98,
+            5
+        ],
+        "bottom-right": [
+            97,
+            37
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002534/hr-002.png",
+    "imageHeight": 40,
+    "imageWidth": 101
+}

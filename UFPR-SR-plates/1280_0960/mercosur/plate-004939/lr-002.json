@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RUG5D00",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            36,
+            3
+        ],
+        "bottom-right": [
+            35,
+            14
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004939/lr-002.png",
+    "imageHeight": 17,
+    "imageWidth": 39
+}

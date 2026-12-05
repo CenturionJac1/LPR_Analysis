@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AMW4G82",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            111,
+            7
+        ],
+        "bottom-right": [
+            111,
+            41
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004001/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 114
+}

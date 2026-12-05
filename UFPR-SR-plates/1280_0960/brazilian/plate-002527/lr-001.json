@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AVY6533",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            35,
+            3
+        ],
+        "bottom-right": [
+            35,
+            20
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002527/lr-001.png",
+    "imageHeight": 23,
+    "imageWidth": 38
+}

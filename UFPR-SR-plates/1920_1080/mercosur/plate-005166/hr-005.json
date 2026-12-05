@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RFU6J80",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            99,
+            3
+        ],
+        "bottom-right": [
+            99,
+            35
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005166/hr-005.png",
+    "imageHeight": 38,
+    "imageWidth": 102
+}

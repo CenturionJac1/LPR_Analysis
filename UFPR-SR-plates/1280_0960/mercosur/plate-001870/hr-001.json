@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "TAJ4I57",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            61,
+            3
+        ],
+        "bottom-right": [
+            61,
+            25
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001870/hr-001.png",
+    "imageHeight": 28,
+    "imageWidth": 64
+}

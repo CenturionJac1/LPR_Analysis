@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SHM6D98",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            77,
+            4
+        ],
+        "bottom-right": [
+            73,
+            34
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005321/hr-001.png",
+    "imageHeight": 37,
+    "imageWidth": 80
+}

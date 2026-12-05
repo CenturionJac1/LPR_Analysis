@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAR4J24",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            90,
+            3
+        ],
+        "bottom-right": [
+            90,
+            32
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000909/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 93
+}

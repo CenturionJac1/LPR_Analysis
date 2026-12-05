@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GGL7A46",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            114,
+            6
+        ],
+        "bottom-right": [
+            114,
+            41
+        ],
+        "bottom-left": [
+            2,
+            40
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003525/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 117
+}

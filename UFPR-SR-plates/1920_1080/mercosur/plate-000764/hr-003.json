@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EVP5E41",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            101,
+            6
+        ],
+        "bottom-right": [
+            100,
+            37
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000764/hr-003.png",
+    "imageHeight": 40,
+    "imageWidth": 104
+}

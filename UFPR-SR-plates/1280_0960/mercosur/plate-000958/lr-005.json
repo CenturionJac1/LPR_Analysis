@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PVZ7J27",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            28,
+            2
+        ],
+        "bottom-right": [
+            29,
+            13
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000958/lr-005.png",
+    "imageHeight": 17,
+    "imageWidth": 32
+}

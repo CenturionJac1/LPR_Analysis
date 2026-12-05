@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MFC6714",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            71,
+            5
+        ],
+        "bottom-right": [
+            70,
+            33
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001608/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 74
+}

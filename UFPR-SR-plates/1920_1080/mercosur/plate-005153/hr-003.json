@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHK5A43",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            96,
+            4
+        ],
+        "bottom-right": [
+            97,
+            32
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005153/hr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 100
+}

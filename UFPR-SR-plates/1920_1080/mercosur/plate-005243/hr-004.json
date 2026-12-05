@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ENT2C89",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            109,
+            2
+        ],
+        "bottom-right": [
+            109,
+            38
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005243/hr-004.png",
+    "imageHeight": 41,
+    "imageWidth": 112
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FMU3E26",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            65,
+            2
+        ],
+        "bottom-right": [
+            66,
+            29
+        ],
+        "bottom-left": [
+            3,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004857/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 69
+}

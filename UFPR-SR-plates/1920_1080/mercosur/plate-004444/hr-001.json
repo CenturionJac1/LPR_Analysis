@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAX7E01",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            113,
+            5
+        ],
+        "bottom-right": [
+            113,
+            44
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004444/hr-001.png",
+    "imageHeight": 47,
+    "imageWidth": 116
+}

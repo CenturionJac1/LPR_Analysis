@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "APW6500",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            102,
+            5
+        ],
+        "bottom-right": [
+            100,
+            39
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000086/hr-003.png",
+    "imageHeight": 42,
+    "imageWidth": 105
+}

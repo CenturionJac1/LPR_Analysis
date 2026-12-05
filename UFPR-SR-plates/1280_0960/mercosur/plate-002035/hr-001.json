@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FEP6A21",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            63,
+            5
+        ],
+        "bottom-right": [
+            62,
+            32
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002035/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 66
+}

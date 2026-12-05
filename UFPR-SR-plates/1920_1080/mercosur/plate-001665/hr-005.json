@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BER5I70",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            98,
+            6
+        ],
+        "bottom-right": [
+            99,
+            37
+        ],
+        "bottom-left": [
+            3,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001665/hr-005.png",
+    "imageHeight": 40,
+    "imageWidth": 102
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEI2I28",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            47,
+            2
+        ],
+        "bottom-right": [
+            47,
+            16
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002183/lr-004.png",
+    "imageHeight": 19,
+    "imageWidth": 50
+}

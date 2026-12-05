@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVT3J79",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            65,
+            3
+        ],
+        "bottom-right": [
+            66,
+            28
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001839/hr-001.png",
+    "imageHeight": 31,
+    "imageWidth": 69
+}

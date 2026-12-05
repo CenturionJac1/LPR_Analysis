@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MUP7097",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            78,
+            5
+        ],
+        "bottom-right": [
+            77,
+            36
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001325/hr-002.png",
+    "imageHeight": 39,
+    "imageWidth": 81
+}

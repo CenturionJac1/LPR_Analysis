@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "KQT3C28",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            67,
+            5
+        ],
+        "bottom-right": [
+            66,
+            31
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003893/hr-004.png",
+    "imageHeight": 34,
+    "imageWidth": 70
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "PZF6135",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            65,
+            2
+        ],
+        "bottom-right": [
+            66,
+            32
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000539/hr-001.png",
+    "imageHeight": 36,
+    "imageWidth": 69
+}

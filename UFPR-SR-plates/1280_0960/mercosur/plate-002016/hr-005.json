@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AIM2D51",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            53,
+            2
+        ],
+        "bottom-right": [
+            53,
+            20
+        ],
+        "bottom-left": [
+            2,
+            21
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002016/hr-005.png",
+    "imageHeight": 24,
+    "imageWidth": 56
+}

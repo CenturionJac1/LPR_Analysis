@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCC1A40",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            113,
+            5
+        ],
+        "bottom-right": [
+            113,
+            42
+        ],
+        "bottom-left": [
+            2,
+            40
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003004/hr-001.png",
+    "imageHeight": 45,
+    "imageWidth": 116
+}

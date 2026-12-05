@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MGD2502",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            119,
+            4
+        ],
+        "bottom-right": [
+            118,
+            43
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001307/hr-001.png",
+    "imageHeight": 46,
+    "imageWidth": 122
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AYX8005",
+    "plate_corners": {
+        "top-left": [
+            4,
+            3
+        ],
+        "top-right": [
+            97,
+            2
+        ],
+        "bottom-right": [
+            95,
+            32
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002880/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 100
+}

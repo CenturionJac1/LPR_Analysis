@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAP1I21",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            108,
+            4
+        ],
+        "bottom-right": [
+            109,
+            40
+        ],
+        "bottom-left": [
+            3,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000450/hr-005.png",
+    "imageHeight": 43,
+    "imageWidth": 112
+}

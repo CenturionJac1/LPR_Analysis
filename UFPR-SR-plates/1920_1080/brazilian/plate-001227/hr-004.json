@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AKO1015",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            86,
+            2
+        ],
+        "bottom-right": [
+            86,
+            32
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001227/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 89
+}

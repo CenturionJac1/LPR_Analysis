@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BAS8368",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            78,
+            5
+        ],
+        "bottom-right": [
+            79,
+            36
+        ],
+        "bottom-left": [
+            3,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001307/hr-001.png",
+    "imageHeight": 39,
+    "imageWidth": 82
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EYP2F35",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            52,
+            2
+        ],
+        "bottom-right": [
+            51,
+            23
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002262/hr-005.png",
+    "imageHeight": 28,
+    "imageWidth": 55
+}

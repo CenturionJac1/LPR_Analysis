@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEG2005",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            56,
+            2
+        ],
+        "bottom-right": [
+            56,
+            25
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000661/hr-001.png",
+    "imageHeight": 28,
+    "imageWidth": 59
+}

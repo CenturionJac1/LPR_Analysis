@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JAX5D53",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            76,
+            2
+        ],
+        "bottom-right": [
+            76,
+            28
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003790/hr-005.png",
+    "imageHeight": 32,
+    "imageWidth": 79
+}

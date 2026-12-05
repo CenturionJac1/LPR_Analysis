@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "CDP7D63",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            70,
+            5
+        ],
+        "bottom-right": [
+            69,
+            34
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004459/hr-003.png",
+    "imageHeight": 37,
+    "imageWidth": 73
+}

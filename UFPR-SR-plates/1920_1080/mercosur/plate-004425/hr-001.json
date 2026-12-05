@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDU8I62",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            99,
+            4
+        ],
+        "bottom-right": [
+            99,
+            33
+        ],
+        "bottom-left": [
+            4,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004425/hr-001.png",
+    "imageHeight": 36,
+    "imageWidth": 102
+}

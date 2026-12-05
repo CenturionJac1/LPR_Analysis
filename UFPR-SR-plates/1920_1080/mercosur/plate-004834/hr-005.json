@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BBQ8G11",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            89,
+            3
+        ],
+        "bottom-right": [
+            89,
+            30
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004834/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 92
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AOV0151",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            71,
+            3
+        ],
+        "bottom-right": [
+            71,
+            34
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002257/hr-005.png",
+    "imageHeight": 37,
+    "imageWidth": 74
+}

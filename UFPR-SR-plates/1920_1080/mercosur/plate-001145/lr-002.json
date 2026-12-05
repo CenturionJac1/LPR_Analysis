@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AYI4E70",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            44,
+            3
+        ],
+        "bottom-right": [
+            45,
+            18
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001145/lr-002.png",
+    "imageHeight": 21,
+    "imageWidth": 48
+}

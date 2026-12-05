@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "CXI4H44",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            100,
+            5
+        ],
+        "bottom-right": [
+            100,
+            35
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003125/hr-002.png",
+    "imageHeight": 38,
+    "imageWidth": 103
+}

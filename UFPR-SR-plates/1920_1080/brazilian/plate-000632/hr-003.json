@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWD4169",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            109,
+            7
+        ],
+        "bottom-right": [
+            107,
+            42
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000632/hr-003.png",
+    "imageHeight": 45,
+    "imageWidth": 112
+}

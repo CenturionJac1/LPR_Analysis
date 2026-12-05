@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEL7730",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            56,
+            2
+        ],
+        "bottom-right": [
+            57,
+            24
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000967/hr-003.png",
+    "imageHeight": 27,
+    "imageWidth": 60
+}

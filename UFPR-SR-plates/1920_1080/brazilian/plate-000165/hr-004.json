@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ENE3434",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            111,
+            6
+        ],
+        "bottom-right": [
+            110,
+            44
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000165/hr-004.png",
+    "imageHeight": 47,
+    "imageWidth": 114
+}

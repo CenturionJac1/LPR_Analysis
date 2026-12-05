@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCX5B31",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            91,
+            4
+        ],
+        "bottom-right": [
+            90,
+            30
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004890/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 94
+}

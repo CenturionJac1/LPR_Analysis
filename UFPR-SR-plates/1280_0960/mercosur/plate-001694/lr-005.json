@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFE8E27",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            28,
+            13
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001694/lr-005.png",
+    "imageHeight": 16,
+    "imageWidth": 32
+}

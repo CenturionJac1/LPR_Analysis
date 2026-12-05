@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEX8G16",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            46,
+            3
+        ],
+        "bottom-right": [
+            46,
+            18
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004493/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 49
+}

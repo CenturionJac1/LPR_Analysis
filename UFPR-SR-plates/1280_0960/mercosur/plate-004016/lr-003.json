@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "IEZ2B56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            37,
+            2
+        ],
+        "bottom-right": [
+            37,
+            17
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004016/lr-003.png",
+    "imageHeight": 20,
+    "imageWidth": 40
+}

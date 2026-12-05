@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PNF7A28",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            69,
+            5
+        ],
+        "bottom-right": [
+            68,
+            31
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004913/hr-005.png",
+    "imageHeight": 34,
+    "imageWidth": 72
+}

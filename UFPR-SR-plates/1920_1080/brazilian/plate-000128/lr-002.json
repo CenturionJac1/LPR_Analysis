@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AUL8573",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            57,
+            4
+        ],
+        "bottom-right": [
+            57,
+            21
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000128/lr-002.png",
+    "imageHeight": 24,
+    "imageWidth": 60
+}

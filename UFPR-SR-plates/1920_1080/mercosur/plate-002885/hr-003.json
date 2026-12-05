@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AUS4J99",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            104,
+            6
+        ],
+        "bottom-right": [
+            102,
+            39
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002885/hr-003.png",
+    "imageHeight": 42,
+    "imageWidth": 107
+}

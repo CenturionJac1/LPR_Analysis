@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAR8I45",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            52,
+            2
+        ],
+        "bottom-right": [
+            52,
+            24
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002188/hr-005.png",
+    "imageHeight": 27,
+    "imageWidth": 55
+}

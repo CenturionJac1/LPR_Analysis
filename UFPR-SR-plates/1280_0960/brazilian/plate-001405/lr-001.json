@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AXL0097",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            36,
+            2
+        ],
+        "bottom-right": [
+            35,
+            15
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001405/lr-001.png",
+    "imageHeight": 18,
+    "imageWidth": 39
+}

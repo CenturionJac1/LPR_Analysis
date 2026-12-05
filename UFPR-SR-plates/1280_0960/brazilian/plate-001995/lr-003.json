@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ALO2594",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            41,
+            3
+        ],
+        "bottom-right": [
+            41,
+            17
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001995/lr-003.png",
+    "imageHeight": 20,
+    "imageWidth": 44
+}

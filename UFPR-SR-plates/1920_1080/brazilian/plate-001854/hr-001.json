@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEU2018",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            118,
+            5
+        ],
+        "bottom-right": [
+            117,
+            46
+        ],
+        "bottom-left": [
+            2,
+            42
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001854/hr-001.png",
+    "imageHeight": 49,
+    "imageWidth": 121
+}

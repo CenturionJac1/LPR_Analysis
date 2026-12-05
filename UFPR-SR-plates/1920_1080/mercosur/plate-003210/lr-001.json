@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAR3E83",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            47,
+            2
+        ],
+        "bottom-right": [
+            48,
+            17
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003210/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 51
+}

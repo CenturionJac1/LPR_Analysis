@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FZF7I69",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            33,
+            2
+        ],
+        "bottom-right": [
+            33,
+            16
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003318/lr-004.png",
+    "imageHeight": 19,
+    "imageWidth": 36
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SXF2C35",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            29,
+            14
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000627/lr-002.png",
+    "imageHeight": 17,
+    "imageWidth": 32
+}

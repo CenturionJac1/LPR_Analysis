@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AZF2785",
+    "plate_corners": {
+        "top-left": [
+            7,
+            2
+        ],
+        "top-right": [
+            74,
+            8
+        ],
+        "bottom-right": [
+            70,
+            35
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002269/hr-005.png",
+    "imageHeight": 38,
+    "imageWidth": 77
+}

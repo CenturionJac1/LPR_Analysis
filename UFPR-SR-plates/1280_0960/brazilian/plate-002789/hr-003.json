@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FIR3267",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            70,
+            7
+        ],
+        "bottom-right": [
+            67,
+            36
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002789/hr-003.png",
+    "imageHeight": 39,
+    "imageWidth": 73
+}

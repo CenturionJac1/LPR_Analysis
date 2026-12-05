@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZV1C70",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            37,
+            2
+        ],
+        "bottom-right": [
+            37,
+            15
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003267/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 40
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QAH5C74",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            37,
+            2
+        ],
+        "bottom-right": [
+            37,
+            18
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004068/lr-003.png",
+    "imageHeight": 22,
+    "imageWidth": 40
+}

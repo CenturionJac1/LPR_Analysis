@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEC2J62",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            59,
+            2
+        ],
+        "bottom-right": [
+            58,
+            28
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002017/hr-001.png",
+    "imageHeight": 33,
+    "imageWidth": 62
+}

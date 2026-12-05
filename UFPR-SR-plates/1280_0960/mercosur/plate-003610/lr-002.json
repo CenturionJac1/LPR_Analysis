@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "DHV2G17",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            38,
+            4
+        ],
+        "bottom-right": [
+            38,
+            20
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003610/lr-002.png",
+    "imageHeight": 23,
+    "imageWidth": 41
+}

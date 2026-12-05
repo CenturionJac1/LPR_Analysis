@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVO2G80",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            29,
+            15
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004496/lr-004.png",
+    "imageHeight": 18,
+    "imageWidth": 32
+}

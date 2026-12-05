@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWS2203",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            69,
+            3
+        ],
+        "bottom-right": [
+            68,
+            30
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001417/hr-003.png",
+    "imageHeight": 33,
+    "imageWidth": 72
+}

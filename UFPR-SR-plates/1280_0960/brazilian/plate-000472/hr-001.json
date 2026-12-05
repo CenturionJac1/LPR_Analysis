@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "KRM4679",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            61,
+            3
+        ],
+        "bottom-right": [
+            61,
+            31
+        ],
+        "bottom-left": [
+            3,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000472/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 64
+}

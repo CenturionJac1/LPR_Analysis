@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDP7D63",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            43,
+            4
+        ],
+        "bottom-right": [
+            43,
+            19
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001096/lr-003.png",
+    "imageHeight": 22,
+    "imageWidth": 46
+}

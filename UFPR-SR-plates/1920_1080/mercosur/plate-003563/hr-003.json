@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "KZM6J98",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            89,
+            3
+        ],
+        "bottom-right": [
+            88,
+            31
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003563/hr-003.png",
+    "imageHeight": 34,
+    "imageWidth": 92
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "EUD2619",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            76,
+            6
+        ],
+        "bottom-right": [
+            75,
+            39
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001612/hr-001.png",
+    "imageHeight": 42,
+    "imageWidth": 79
+}

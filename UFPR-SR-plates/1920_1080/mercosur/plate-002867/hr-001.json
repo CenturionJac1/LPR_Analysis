@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "MII3C54",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            87,
+            2
+        ],
+        "bottom-right": [
+            88,
+            31
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002867/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 91
+}

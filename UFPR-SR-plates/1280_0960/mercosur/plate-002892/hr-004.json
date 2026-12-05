@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EBO3G04",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            67,
+            3
+        ],
+        "bottom-right": [
+            68,
+            30
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002892/hr-004.png",
+    "imageHeight": 33,
+    "imageWidth": 71
+}

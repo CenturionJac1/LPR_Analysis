@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OMA7225",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            78,
+            5
+        ],
+        "bottom-right": [
+            76,
+            38
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002666/hr-001.png",
+    "imageHeight": 41,
+    "imageWidth": 81
+}

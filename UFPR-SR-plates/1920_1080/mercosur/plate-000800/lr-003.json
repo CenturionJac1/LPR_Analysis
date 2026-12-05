@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZO1B92",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            46,
+            3
+        ],
+        "bottom-right": [
+            46,
+            17
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000800/lr-003.png",
+    "imageHeight": 20,
+    "imageWidth": 49
+}

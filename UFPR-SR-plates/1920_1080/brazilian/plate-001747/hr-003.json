@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "API6452",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            105,
+            5
+        ],
+        "bottom-right": [
+            104,
+            40
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001747/hr-003.png",
+    "imageHeight": 43,
+    "imageWidth": 108
+}

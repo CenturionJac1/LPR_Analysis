@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AYE7716",
+    "plate_corners": {
+        "top-left": [
+            5,
+            3
+        ],
+        "top-right": [
+            97,
+            2
+        ],
+        "bottom-right": [
+            97,
+            33
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000451/hr-002.png",
+    "imageHeight": 37,
+    "imageWidth": 100
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AQT5180",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            75,
+            6
+        ],
+        "bottom-right": [
+            74,
+            42
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001667/hr-001.png",
+    "imageHeight": 45,
+    "imageWidth": 78
+}

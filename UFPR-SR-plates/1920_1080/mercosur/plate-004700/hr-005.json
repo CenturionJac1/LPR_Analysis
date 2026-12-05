@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RUW4A42",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            103,
+            6
+        ],
+        "bottom-right": [
+            101,
+            41
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004700/hr-005.png",
+    "imageHeight": 44,
+    "imageWidth": 106
+}

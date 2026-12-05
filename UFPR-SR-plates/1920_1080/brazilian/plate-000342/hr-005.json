@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FBL2520",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            102,
+            5
+        ],
+        "bottom-right": [
+            101,
+            39
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000342/hr-005.png",
+    "imageHeight": 42,
+    "imageWidth": 105
+}

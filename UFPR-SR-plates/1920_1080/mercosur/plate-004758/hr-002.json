@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHS7C30",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            112,
+            4
+        ],
+        "bottom-right": [
+            112,
+            40
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004758/hr-002.png",
+    "imageHeight": 43,
+    "imageWidth": 115
+}

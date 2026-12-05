@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "DTI4J49",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            62,
+            5
+        ],
+        "bottom-right": [
+            62,
+            31
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001375/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 65
+}

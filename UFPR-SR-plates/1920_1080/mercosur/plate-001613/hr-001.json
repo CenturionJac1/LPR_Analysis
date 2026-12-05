@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EEZ5G92",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            93,
+            3
+        ],
+        "bottom-right": [
+            92,
+            35
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001613/hr-001.png",
+    "imageHeight": 38,
+    "imageWidth": 96
+}

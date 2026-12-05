@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVG2G39",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            102,
+            3
+        ],
+        "bottom-right": [
+            102,
+            36
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002970/hr-005.png",
+    "imageHeight": 39,
+    "imageWidth": 105
+}

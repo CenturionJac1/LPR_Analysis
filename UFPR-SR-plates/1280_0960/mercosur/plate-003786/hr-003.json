@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFM8D68",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            78,
+            5
+        ],
+        "bottom-right": [
+            78,
+            37
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003786/hr-003.png",
+    "imageHeight": 40,
+    "imageWidth": 81
+}

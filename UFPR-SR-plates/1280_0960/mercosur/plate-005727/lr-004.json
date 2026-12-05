@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BBM5C30",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            36,
+            4
+        ],
+        "bottom-right": [
+            36,
+            21
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005727/lr-004.png",
+    "imageHeight": 24,
+    "imageWidth": 39
+}

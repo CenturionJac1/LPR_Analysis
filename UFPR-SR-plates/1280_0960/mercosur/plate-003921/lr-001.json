@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAY1H82",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            29,
+            12
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003921/lr-001.png",
+    "imageHeight": 16,
+    "imageWidth": 32
+}

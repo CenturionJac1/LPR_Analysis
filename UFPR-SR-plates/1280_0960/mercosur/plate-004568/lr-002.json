@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "OCP7E53",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            33,
+            2
+        ],
+        "bottom-right": [
+            33,
+            13
+        ],
+        "bottom-left": [
+            3,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004568/lr-002.png",
+    "imageHeight": 16,
+    "imageWidth": 36
+}

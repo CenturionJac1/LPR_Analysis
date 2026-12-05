@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QOO2A27",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            51,
+            2
+        ],
+        "bottom-right": [
+            51,
+            20
+        ],
+        "bottom-left": [
+            3,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002522/lr-005.png",
+    "imageHeight": 23,
+    "imageWidth": 54
+}

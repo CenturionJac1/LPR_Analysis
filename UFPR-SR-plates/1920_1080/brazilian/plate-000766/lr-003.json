@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "KYB7627",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            44,
+            2
+        ],
+        "bottom-right": [
+            44,
+            16
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000766/lr-003.png",
+    "imageHeight": 19,
+    "imageWidth": 47
+}

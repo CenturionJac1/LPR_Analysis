@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "CNT4681",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            86,
+            2
+        ],
+        "bottom-right": [
+            86,
+            32
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002445/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 89
+}

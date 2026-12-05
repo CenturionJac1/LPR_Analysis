@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEN2I12",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            42,
+            3
+        ],
+        "bottom-right": [
+            41,
+            17
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001372/lr-003.png",
+    "imageHeight": 20,
+    "imageWidth": 45
+}

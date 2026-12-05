@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "LUI7D84",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            104,
+            2
+        ],
+        "bottom-right": [
+            103,
+            39
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004907/hr-003.png",
+    "imageHeight": 42,
+    "imageWidth": 107
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BBQ5713",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            109,
+            6
+        ],
+        "bottom-right": [
+            107,
+            47
+        ],
+        "bottom-left": [
+            2,
+            44
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002725/hr-001.png",
+    "imageHeight": 50,
+    "imageWidth": 112
+}

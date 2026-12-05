@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AQO8467",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            88,
+            2
+        ],
+        "bottom-right": [
+            88,
+            30
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001185/hr-002.png",
+    "imageHeight": 34,
+    "imageWidth": 91
+}

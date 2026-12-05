@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "JMN1164",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            61,
+            2
+        ],
+        "bottom-right": [
+            61,
+            29
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001147/hr-002.png",
+    "imageHeight": 32,
+    "imageWidth": 64
+}

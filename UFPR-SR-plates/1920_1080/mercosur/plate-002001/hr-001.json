@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDX5D72",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            114,
+            2
+        ],
+        "bottom-right": [
+            113,
+            41
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002001/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 117
+}

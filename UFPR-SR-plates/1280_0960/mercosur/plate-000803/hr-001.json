@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QOT1A11",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            64,
+            4
+        ],
+        "bottom-right": [
+            64,
+            34
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000803/hr-001.png",
+    "imageHeight": 37,
+    "imageWidth": 67
+}

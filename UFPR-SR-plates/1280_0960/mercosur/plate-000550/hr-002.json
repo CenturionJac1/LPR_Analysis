@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SHV2H13",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            66,
+            2
+        ],
+        "bottom-right": [
+            66,
+            27
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000550/hr-002.png",
+    "imageHeight": 30,
+    "imageWidth": 69
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RTU4I44",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            54,
+            3
+        ],
+        "bottom-right": [
+            54,
+            20
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005072/lr-002.png",
+    "imageHeight": 23,
+    "imageWidth": 57
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MBV6027",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            89,
+            4
+        ],
+        "bottom-right": [
+            91,
+            33
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001409/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 94
+}

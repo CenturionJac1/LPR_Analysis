@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCP9A15",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            27,
+            2
+        ],
+        "bottom-right": [
+            27,
+            14
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001747/lr-002.png",
+    "imageHeight": 18,
+    "imageWidth": 30
+}

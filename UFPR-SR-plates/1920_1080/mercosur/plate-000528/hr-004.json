@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AWG4J50",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            95,
+            5
+        ],
+        "bottom-right": [
+            94,
+            33
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000528/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 98
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PVO4A60",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            61,
+            5
+        ],
+        "bottom-right": [
+            61,
+            29
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005551/hr-003.png",
+    "imageHeight": 32,
+    "imageWidth": 64
+}

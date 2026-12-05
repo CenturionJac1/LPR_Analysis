@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "DQY9153",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            29,
+            15
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000930/lr-005.png",
+    "imageHeight": 19,
+    "imageWidth": 32
+}

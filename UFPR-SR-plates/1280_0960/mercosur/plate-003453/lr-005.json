@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "APW9A04",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            29,
+            11
+        ],
+        "bottom-left": [
+            2,
+            11
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003453/lr-005.png",
+    "imageHeight": 14,
+    "imageWidth": 32
+}

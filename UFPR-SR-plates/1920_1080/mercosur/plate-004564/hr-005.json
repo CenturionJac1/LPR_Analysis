@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GFP8J68",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            93,
+            5
+        ],
+        "bottom-right": [
+            93,
+            36
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004564/hr-005.png",
+    "imageHeight": 39,
+    "imageWidth": 96
+}

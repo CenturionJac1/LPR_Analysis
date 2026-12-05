@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SHJ3I51",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            41,
+            2
+        ],
+        "bottom-right": [
+            41,
+            15
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003539/lr-005.png",
+    "imageHeight": 18,
+    "imageWidth": 44
+}

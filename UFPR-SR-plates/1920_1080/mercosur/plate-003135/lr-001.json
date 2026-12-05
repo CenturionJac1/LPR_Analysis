@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PXO1B56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            42,
+            2
+        ],
+        "bottom-right": [
+            42,
+            16
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003135/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 45
+}

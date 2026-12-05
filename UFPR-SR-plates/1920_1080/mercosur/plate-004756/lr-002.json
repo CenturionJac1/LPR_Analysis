@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEF6F66",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            43,
+            4
+        ],
+        "bottom-right": [
+            43,
+            17
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004756/lr-002.png",
+    "imageHeight": 20,
+    "imageWidth": 46
+}

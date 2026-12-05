@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "HNI6624",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            56,
+            2
+        ],
+        "bottom-right": [
+            57,
+            27
+        ],
+        "bottom-left": [
+            3,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000094/hr-001.png",
+    "imageHeight": 31,
+    "imageWidth": 60
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OVH9740",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            103,
+            4
+        ],
+        "bottom-right": [
+            103,
+            37
+        ],
+        "bottom-left": [
+            3,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001076/hr-004.png",
+    "imageHeight": 40,
+    "imageWidth": 106
+}

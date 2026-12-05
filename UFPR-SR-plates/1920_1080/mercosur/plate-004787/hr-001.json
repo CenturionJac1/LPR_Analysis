@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PVV9E81",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            110,
+            8
+        ],
+        "bottom-right": [
+            110,
+            40
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004787/hr-001.png",
+    "imageHeight": 43,
+    "imageWidth": 113
+}

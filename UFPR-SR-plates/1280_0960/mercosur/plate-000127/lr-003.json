@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDX7C92",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            31,
+            3
+        ],
+        "bottom-right": [
+            31,
+            16
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000127/lr-003.png",
+    "imageHeight": 19,
+    "imageWidth": 34
+}

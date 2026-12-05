@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWN1987",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            45,
+            4
+        ],
+        "bottom-right": [
+            45,
+            20
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002197/lr-004.png",
+    "imageHeight": 23,
+    "imageWidth": 48
+}

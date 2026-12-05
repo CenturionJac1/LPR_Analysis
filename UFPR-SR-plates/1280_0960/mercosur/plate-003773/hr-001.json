@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "DIZ9G81",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            74,
+            6
+        ],
+        "bottom-right": [
+            72,
+            37
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003773/hr-001.png",
+    "imageHeight": 40,
+    "imageWidth": 77
+}

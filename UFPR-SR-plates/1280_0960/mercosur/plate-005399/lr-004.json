@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AJL2B92",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            40,
+            3
+        ],
+        "bottom-right": [
+            40,
+            17
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005399/lr-004.png",
+    "imageHeight": 20,
+    "imageWidth": 43
+}

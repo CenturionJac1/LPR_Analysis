@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PVG1A36",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            104,
+            6
+        ],
+        "bottom-right": [
+            104,
+            39
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005168/hr-005.png",
+    "imageHeight": 42,
+    "imageWidth": 107
+}

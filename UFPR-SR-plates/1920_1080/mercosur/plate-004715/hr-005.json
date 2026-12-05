@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCY5H69",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            103,
+            8
+        ],
+        "bottom-right": [
+            102,
+            41
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004715/hr-005.png",
+    "imageHeight": 44,
+    "imageWidth": 106
+}

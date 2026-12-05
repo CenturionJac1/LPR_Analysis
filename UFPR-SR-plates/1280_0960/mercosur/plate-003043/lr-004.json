@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AUS9C77",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            32,
+            2
+        ],
+        "bottom-right": [
+            31,
+            17
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003043/lr-004.png",
+    "imageHeight": 21,
+    "imageWidth": 35
+}

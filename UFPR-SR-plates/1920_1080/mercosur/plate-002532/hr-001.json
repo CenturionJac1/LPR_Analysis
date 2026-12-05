@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AMU6C30",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            109,
+            6
+        ],
+        "bottom-right": [
+            110,
+            39
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002532/hr-001.png",
+    "imageHeight": 42,
+    "imageWidth": 113
+}

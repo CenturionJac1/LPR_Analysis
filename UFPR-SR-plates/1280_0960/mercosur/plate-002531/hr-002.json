@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ARB9B70",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            59,
+            2
+        ],
+        "bottom-right": [
+            58,
+            27
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002531/hr-002.png",
+    "imageHeight": 30,
+    "imageWidth": 62
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ATQ8A26",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            76,
+            6
+        ],
+        "bottom-right": [
+            75,
+            38
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005051/hr-001.png",
+    "imageHeight": 41,
+    "imageWidth": 79
+}

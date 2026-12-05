@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OZM4167",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            87,
+            5
+        ],
+        "bottom-right": [
+            86,
+            34
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000264/hr-003.png",
+    "imageHeight": 37,
+    "imageWidth": 90
+}

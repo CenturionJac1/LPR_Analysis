@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MRS2996",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            30,
+            16
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000688/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 33
+}

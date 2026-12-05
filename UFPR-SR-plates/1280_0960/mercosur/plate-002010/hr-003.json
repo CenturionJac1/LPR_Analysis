@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHA1G55",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            66,
+            5
+        ],
+        "bottom-right": [
+            63,
+            32
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002010/hr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 69
+}

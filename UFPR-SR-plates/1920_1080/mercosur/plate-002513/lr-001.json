@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHU9I38",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            41,
+            2
+        ],
+        "bottom-right": [
+            41,
+            14
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002513/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 44
+}

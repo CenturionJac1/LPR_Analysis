@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHX2G94",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            28,
+            3
+        ],
+        "bottom-right": [
+            27,
+            12
+        ],
+        "bottom-left": [
+            2,
+            11
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003910/lr-001.png",
+    "imageHeight": 15,
+    "imageWidth": 31
+}

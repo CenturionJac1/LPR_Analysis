@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BAG7594",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            112,
+            7
+        ],
+        "bottom-right": [
+            111,
+            42
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000396/hr-002.png",
+    "imageHeight": 45,
+    "imageWidth": 115
+}

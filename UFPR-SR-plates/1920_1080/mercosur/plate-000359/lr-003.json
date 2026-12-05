@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EFC5F77",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            53,
+            3
+        ],
+        "bottom-right": [
+            52,
+            18
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000359/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 56
+}

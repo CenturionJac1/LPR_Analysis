@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZV8C85",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            102,
+            6
+        ],
+        "bottom-right": [
+            101,
+            37
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001667/hr-003.png",
+    "imageHeight": 40,
+    "imageWidth": 105
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "IAI3B28",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            68,
+            2
+        ],
+        "bottom-right": [
+            67,
+            30
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000861/hr-002.png",
+    "imageHeight": 34,
+    "imageWidth": 71
+}

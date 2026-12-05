@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AJG3018",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            49,
+            2
+        ],
+        "bottom-right": [
+            49,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001271/lr-004.png",
+    "imageHeight": 21,
+    "imageWidth": 52
+}

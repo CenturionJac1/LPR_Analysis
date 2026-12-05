@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OOK7621",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            95,
+            5
+        ],
+        "bottom-right": [
+            93,
+            37
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002632/hr-003.png",
+    "imageHeight": 40,
+    "imageWidth": 98
+}

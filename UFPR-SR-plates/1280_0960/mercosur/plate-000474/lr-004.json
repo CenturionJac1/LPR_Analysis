@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JET7A99",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            32,
+            2
+        ],
+        "bottom-right": [
+            33,
+            17
+        ],
+        "bottom-left": [
+            3,
+            19
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000474/lr-004.png",
+    "imageHeight": 22,
+    "imageWidth": 36
+}

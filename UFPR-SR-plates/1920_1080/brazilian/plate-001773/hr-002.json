@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "GDW2435",
+    "plate_corners": {
+        "top-left": [
+            6,
+            2
+        ],
+        "top-right": [
+            109,
+            3
+        ],
+        "bottom-right": [
+            105,
+            40
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001773/hr-002.png",
+    "imageHeight": 43,
+    "imageWidth": 112
+}

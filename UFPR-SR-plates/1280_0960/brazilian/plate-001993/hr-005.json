@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "PBO2564",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            67,
+            4
+        ],
+        "bottom-right": [
+            67,
+            33
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001993/hr-005.png",
+    "imageHeight": 36,
+    "imageWidth": 70
+}

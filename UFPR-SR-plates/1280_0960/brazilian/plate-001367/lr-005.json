@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ATT1779",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            39,
+            3
+        ],
+        "bottom-right": [
+            38,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001367/lr-005.png",
+    "imageHeight": 21,
+    "imageWidth": 42
+}

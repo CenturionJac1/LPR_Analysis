@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "MLV2D97",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            112,
+            6
+        ],
+        "bottom-right": [
+            110,
+            40
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000222/hr-001.png",
+    "imageHeight": 43,
+    "imageWidth": 115
+}

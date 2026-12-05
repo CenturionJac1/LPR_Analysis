@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "PNZ2455",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            107,
+            5
+        ],
+        "bottom-right": [
+            105,
+            39
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002733/hr-004.png",
+    "imageHeight": 42,
+    "imageWidth": 110
+}

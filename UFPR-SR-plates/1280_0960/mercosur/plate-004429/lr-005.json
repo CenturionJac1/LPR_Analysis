@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEX1H49",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            34,
+            3
+        ],
+        "bottom-right": [
+            33,
+            15
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004429/lr-005.png",
+    "imageHeight": 18,
+    "imageWidth": 37
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BED1D38",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            72,
+            7
+        ],
+        "bottom-right": [
+            71,
+            38
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003266/hr-002.png",
+    "imageHeight": 41,
+    "imageWidth": 75
+}

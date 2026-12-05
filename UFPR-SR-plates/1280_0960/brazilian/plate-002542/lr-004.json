@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AZH3593",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            37,
+            10
+        ],
+        "bottom-right": [
+            36,
+            25
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002542/lr-004.png",
+    "imageHeight": 28,
+    "imageWidth": 40
+}

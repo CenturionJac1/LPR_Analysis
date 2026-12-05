@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JFA1B04",
+    "plate_corners": {
+        "top-left": [
+            3,
+            5
+        ],
+        "top-right": [
+            62,
+            2
+        ],
+        "bottom-right": [
+            62,
+            29
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001269/hr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 65
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ARW4912",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            62,
+            3
+        ],
+        "bottom-right": [
+            62,
+            30
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001136/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 65
+}

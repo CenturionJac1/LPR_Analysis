@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MHF9082",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            107,
+            4
+        ],
+        "bottom-right": [
+            106,
+            43
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001687/hr-003.png",
+    "imageHeight": 46,
+    "imageWidth": 110
+}

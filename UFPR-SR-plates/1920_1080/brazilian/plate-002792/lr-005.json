@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AYU6680",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            44,
+            2
+        ],
+        "bottom-right": [
+            44,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002792/lr-005.png",
+    "imageHeight": 21,
+    "imageWidth": 47
+}

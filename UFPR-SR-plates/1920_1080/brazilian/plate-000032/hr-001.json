@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AQI0519",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            113,
+            8
+        ],
+        "bottom-right": [
+            114,
+            45
+        ],
+        "bottom-left": [
+            2,
+            40
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000032/hr-001.png",
+    "imageHeight": 48,
+    "imageWidth": 117
+}

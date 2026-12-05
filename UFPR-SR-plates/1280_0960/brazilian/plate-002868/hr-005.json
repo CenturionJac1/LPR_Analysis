@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AHJ1220",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            72,
+            8
+        ],
+        "bottom-right": [
+            71,
+            38
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002868/hr-005.png",
+    "imageHeight": 41,
+    "imageWidth": 75
+}

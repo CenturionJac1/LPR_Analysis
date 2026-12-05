@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEL8421",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            33,
+            5
+        ],
+        "bottom-right": [
+            33,
+            20
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002280/lr-003.png",
+    "imageHeight": 23,
+    "imageWidth": 36
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AVL5215",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            57,
+            4
+        ],
+        "bottom-right": [
+            57,
+            29
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000013/hr-002.png",
+    "imageHeight": 32,
+    "imageWidth": 60
+}

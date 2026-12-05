@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHQ7A21",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            61,
+            2
+        ],
+        "bottom-right": [
+            62,
+            28
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000596/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 65
+}

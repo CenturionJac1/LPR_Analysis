@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FIP1H13",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            112,
+            2
+        ],
+        "bottom-right": [
+            112,
+            42
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004235/hr-003.png",
+    "imageHeight": 45,
+    "imageWidth": 115
+}

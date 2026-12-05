@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AVY6533",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            100,
+            6
+        ],
+        "bottom-right": [
+            99,
+            57
+        ],
+        "bottom-left": [
+            2,
+            53
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002527/hr-001.png",
+    "imageHeight": 60,
+    "imageWidth": 103
+}

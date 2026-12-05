@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FKV6535",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            70,
+            6
+        ],
+        "bottom-right": [
+            69,
+            35
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002323/hr-005.png",
+    "imageHeight": 38,
+    "imageWidth": 73
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RAB4G18",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            115,
+            8
+        ],
+        "bottom-right": [
+            114,
+            45
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002580/hr-001.png",
+    "imageHeight": 48,
+    "imageWidth": 118
+}

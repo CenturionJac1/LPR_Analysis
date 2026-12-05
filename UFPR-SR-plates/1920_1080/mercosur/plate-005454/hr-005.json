@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AWO8B86",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            79,
+            2
+        ],
+        "bottom-right": [
+            79,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005454/hr-005.png",
+    "imageHeight": 29,
+    "imageWidth": 82
+}

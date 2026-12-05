@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "PII1640",
+    "plate_corners": {
+        "top-left": [
+            2,
+            5
+        ],
+        "top-right": [
+            55,
+            2
+        ],
+        "bottom-right": [
+            54,
+            27
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000266/hr-004.png",
+    "imageHeight": 32,
+    "imageWidth": 58
+}

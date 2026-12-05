@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "HRI1874",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            36,
+            2
+        ],
+        "bottom-right": [
+            37,
+            17
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000352/lr-002.png",
+    "imageHeight": 21,
+    "imageWidth": 40
+}

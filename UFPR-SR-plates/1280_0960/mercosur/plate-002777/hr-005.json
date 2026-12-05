@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVR5G20",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            67,
+            4
+        ],
+        "bottom-right": [
+            66,
+            32
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002777/hr-005.png",
+    "imageHeight": 35,
+    "imageWidth": 70
+}

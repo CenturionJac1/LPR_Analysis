@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWA2025",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            27,
+            4
+        ],
+        "bottom-right": [
+            27,
+            15
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001539/lr-004.png",
+    "imageHeight": 18,
+    "imageWidth": 30
+}

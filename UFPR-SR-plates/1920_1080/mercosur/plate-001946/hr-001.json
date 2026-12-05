@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BZK8A71",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            113,
+            7
+        ],
+        "bottom-right": [
+            112,
+            42
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001946/hr-001.png",
+    "imageHeight": 45,
+    "imageWidth": 116
+}

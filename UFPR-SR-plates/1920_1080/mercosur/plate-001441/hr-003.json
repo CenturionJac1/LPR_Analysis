@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AGA9D49",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            81,
+            3
+        ],
+        "bottom-right": [
+            81,
+            30
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001441/hr-003.png",
+    "imageHeight": 33,
+    "imageWidth": 84
+}

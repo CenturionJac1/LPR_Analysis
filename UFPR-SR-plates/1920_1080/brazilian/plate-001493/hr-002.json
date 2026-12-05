@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "PAD1609",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            107,
+            2
+        ],
+        "bottom-right": [
+            107,
+            38
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001493/hr-002.png",
+    "imageHeight": 41,
+    "imageWidth": 110
+}

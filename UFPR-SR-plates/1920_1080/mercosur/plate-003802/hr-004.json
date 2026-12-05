@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RUP5E14",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            102,
+            3
+        ],
+        "bottom-right": [
+            103,
+            36
+        ],
+        "bottom-left": [
+            3,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003802/hr-004.png",
+    "imageHeight": 39,
+    "imageWidth": 106
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ODG9582",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            34,
+            3
+        ],
+        "bottom-right": [
+            33,
+            16
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000320/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 37
+}

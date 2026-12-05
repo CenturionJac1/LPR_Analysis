@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BES3C76",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            110,
+            3
+        ],
+        "bottom-right": [
+            109,
+            37
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005253/hr-003.png",
+    "imageHeight": 40,
+    "imageWidth": 113
+}

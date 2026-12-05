@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEO2G64",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            53,
+            4
+        ],
+        "bottom-right": [
+            53,
+            21
+        ],
+        "bottom-left": [
+            2,
+            20
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002028/lr-005.png",
+    "imageHeight": 24,
+    "imageWidth": 56
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "TAX1C18",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            65,
+            3
+        ],
+        "bottom-right": [
+            65,
+            30
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002673/hr-003.png",
+    "imageHeight": 33,
+    "imageWidth": 68
+}

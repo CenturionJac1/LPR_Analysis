@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FUI1I94",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            85,
+            2
+        ],
+        "bottom-right": [
+            85,
+            31
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002432/hr-002.png",
+    "imageHeight": 34,
+    "imageWidth": 88
+}

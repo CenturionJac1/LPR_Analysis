@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "MHX2E29",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            102,
+            6
+        ],
+        "bottom-right": [
+            101,
+            38
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003500/hr-004.png",
+    "imageHeight": 41,
+    "imageWidth": 105
+}

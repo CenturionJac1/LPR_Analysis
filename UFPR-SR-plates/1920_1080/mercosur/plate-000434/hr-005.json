@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEJ4H01",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            103,
+            5
+        ],
+        "bottom-right": [
+            103,
+            38
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000434/hr-005.png",
+    "imageHeight": 41,
+    "imageWidth": 106
+}

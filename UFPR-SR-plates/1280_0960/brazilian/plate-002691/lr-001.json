@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "DWP7629",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            36,
+            4
+        ],
+        "bottom-right": [
+            35,
+            18
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002691/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 39
+}

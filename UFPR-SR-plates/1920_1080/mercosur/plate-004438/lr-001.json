@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AIQ1B14",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            45,
+            2
+        ],
+        "bottom-right": [
+            45,
+            19
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004438/lr-001.png",
+    "imageHeight": 22,
+    "imageWidth": 48
+}

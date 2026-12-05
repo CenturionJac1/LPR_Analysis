@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFB2J53",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            109,
+            2
+        ],
+        "bottom-right": [
+            109,
+            39
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002900/hr-002.png",
+    "imageHeight": 42,
+    "imageWidth": 112
+}

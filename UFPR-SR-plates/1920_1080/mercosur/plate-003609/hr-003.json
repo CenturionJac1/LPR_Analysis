@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EET5J39",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            89,
+            2
+        ],
+        "bottom-right": [
+            88,
+            28
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003609/hr-003.png",
+    "imageHeight": 32,
+    "imageWidth": 92
+}

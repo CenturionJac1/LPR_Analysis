@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PAZ6A39",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            108,
+            5
+        ],
+        "bottom-right": [
+            108,
+            38
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001349/hr-001.png",
+    "imageHeight": 41,
+    "imageWidth": 111
+}

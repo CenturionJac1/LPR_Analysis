@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAN6A13",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            111,
+            6
+        ],
+        "bottom-right": [
+            111,
+            41
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002084/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 114
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BBQ1A72",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            112,
+            6
+        ],
+        "bottom-right": [
+            110,
+            43
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001341/hr-001.png",
+    "imageHeight": 46,
+    "imageWidth": 115
+}

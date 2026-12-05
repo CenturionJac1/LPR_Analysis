@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "CYT2868",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            31,
+            2
+        ],
+        "bottom-right": [
+            31,
+            15
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000940/lr-005.png",
+    "imageHeight": 20,
+    "imageWidth": 34
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHW7D63",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            26,
+            2
+        ],
+        "bottom-right": [
+            26,
+            15
+        ],
+        "bottom-left": [
+            3,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003870/lr-005.png",
+    "imageHeight": 18,
+    "imageWidth": 29
+}

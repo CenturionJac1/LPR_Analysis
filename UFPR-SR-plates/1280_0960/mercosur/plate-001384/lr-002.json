@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCX8J72",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            29,
+            12
+        ],
+        "bottom-left": [
+            2,
+            12
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001384/lr-002.png",
+    "imageHeight": 15,
+    "imageWidth": 32
+}

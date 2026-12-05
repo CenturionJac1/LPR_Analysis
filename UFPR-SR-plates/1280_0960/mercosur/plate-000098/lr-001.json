@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BBY1H26",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            32,
+            3
+        ],
+        "bottom-right": [
+            31,
+            17
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000098/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 35
+}

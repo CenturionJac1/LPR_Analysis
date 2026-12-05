@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "DZA8047",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            97,
+            5
+        ],
+        "bottom-right": [
+            96,
+            38
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000253/hr-001.png",
+    "imageHeight": 41,
+    "imageWidth": 100
+}

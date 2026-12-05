@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "OWO7F86",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            108,
+            5
+        ],
+        "bottom-right": [
+            108,
+            37
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003819/hr-002.png",
+    "imageHeight": 40,
+    "imageWidth": 111
+}

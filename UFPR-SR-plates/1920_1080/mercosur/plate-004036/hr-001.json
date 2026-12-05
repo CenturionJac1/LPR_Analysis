@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "APO5F88",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            93,
+            3
+        ],
+        "bottom-right": [
+            92,
+            32
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004036/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 96
+}

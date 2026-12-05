@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "LTD4282",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            104,
+            2
+        ],
+        "bottom-right": [
+            104,
+            37
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002838/hr-005.png",
+    "imageHeight": 40,
+    "imageWidth": 107
+}

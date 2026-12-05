@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ATL3E29",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            76,
+            3
+        ],
+        "bottom-right": [
+            76,
+            32
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005270/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 79
+}

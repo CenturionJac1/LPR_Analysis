@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDI5B88",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            28,
+            2
+        ],
+        "bottom-right": [
+            29,
+            13
+        ],
+        "bottom-left": [
+            3,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001307/lr-001.png",
+    "imageHeight": 18,
+    "imageWidth": 32
+}

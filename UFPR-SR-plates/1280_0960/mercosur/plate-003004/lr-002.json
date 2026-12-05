@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "IYO4F01",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            35,
+            4
+        ],
+        "bottom-right": [
+            34,
+            18
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003004/lr-002.png",
+    "imageHeight": 21,
+    "imageWidth": 38
+}

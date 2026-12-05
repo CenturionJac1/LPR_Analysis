@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDN7G32",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            34,
+            2
+        ],
+        "bottom-right": [
+            36,
+            17
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004507/lr-005.png",
+    "imageHeight": 20,
+    "imageWidth": 39
+}

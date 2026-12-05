@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SCL6I83",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            82,
+            2
+        ],
+        "bottom-right": [
+            84,
+            27
+        ],
+        "bottom-left": [
+            4,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003427/hr-002.png",
+    "imageHeight": 33,
+    "imageWidth": 87
+}

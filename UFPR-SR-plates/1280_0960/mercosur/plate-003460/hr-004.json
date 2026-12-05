@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFE8C40",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            73,
+            3
+        ],
+        "bottom-right": [
+            73,
+            30
+        ],
+        "bottom-left": [
+            3,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003460/hr-004.png",
+    "imageHeight": 33,
+    "imageWidth": 76
+}

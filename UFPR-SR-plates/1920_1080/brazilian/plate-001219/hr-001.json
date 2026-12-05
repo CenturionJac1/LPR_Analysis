@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FUS0510",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            114,
+            7
+        ],
+        "bottom-right": [
+            111,
+            47
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001219/hr-001.png",
+    "imageHeight": 50,
+    "imageWidth": 117
+}

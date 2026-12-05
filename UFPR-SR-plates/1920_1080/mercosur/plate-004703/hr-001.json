@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JAL8D87",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            111,
+            8
+        ],
+        "bottom-right": [
+            111,
+            40
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004703/hr-001.png",
+    "imageHeight": 43,
+    "imageWidth": 114
+}

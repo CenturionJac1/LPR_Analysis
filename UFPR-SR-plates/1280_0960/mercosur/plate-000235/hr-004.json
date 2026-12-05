@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AXF1G31",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            58,
+            3
+        ],
+        "bottom-right": [
+            59,
+            28
+        ],
+        "bottom-left": [
+            3,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000235/hr-004.png",
+    "imageHeight": 31,
+    "imageWidth": 62
+}

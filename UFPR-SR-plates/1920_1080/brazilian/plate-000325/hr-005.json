@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BAI5835",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            86,
+            7
+        ],
+        "bottom-right": [
+            84,
+            36
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000325/hr-005.png",
+    "imageHeight": 39,
+    "imageWidth": 89
+}

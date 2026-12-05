@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "KUN1A47",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            95,
+            4
+        ],
+        "bottom-right": [
+            92,
+            34
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002873/hr-003.png",
+    "imageHeight": 37,
+    "imageWidth": 98
+}

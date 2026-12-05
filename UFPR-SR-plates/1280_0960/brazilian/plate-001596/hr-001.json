@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ANF2880",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            77,
+            3
+        ],
+        "bottom-right": [
+            77,
+            34
+        ],
+        "bottom-left": [
+            3,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001596/hr-001.png",
+    "imageHeight": 37,
+    "imageWidth": 80
+}

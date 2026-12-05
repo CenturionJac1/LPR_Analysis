@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FAO1463",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            77,
+            6
+        ],
+        "bottom-right": [
+            76,
+            41
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002695/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 80
+}

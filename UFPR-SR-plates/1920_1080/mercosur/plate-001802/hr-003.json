@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHZ9D54",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            106,
+            7
+        ],
+        "bottom-right": [
+            105,
+            39
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001802/hr-003.png",
+    "imageHeight": 42,
+    "imageWidth": 109
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFD4C94",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            35,
+            2
+        ],
+        "bottom-right": [
+            36,
+            16
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003197/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 39
+}

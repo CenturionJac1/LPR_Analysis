@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCJ8A11",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            59,
+            2
+        ],
+        "bottom-right": [
+            59,
+            26
+        ],
+        "bottom-left": [
+            3,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001895/hr-002.png",
+    "imageHeight": 29,
+    "imageWidth": 62
+}

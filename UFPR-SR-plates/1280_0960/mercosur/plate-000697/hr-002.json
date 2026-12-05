@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BBL5E20",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            55,
+            3
+        ],
+        "bottom-right": [
+            56,
+            25
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000697/hr-002.png",
+    "imageHeight": 28,
+    "imageWidth": 59
+}

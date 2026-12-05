@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEC1C03",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            75,
+            7
+        ],
+        "bottom-right": [
+            73,
+            36
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004375/hr-003.png",
+    "imageHeight": 39,
+    "imageWidth": 78
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZG6B33",
+    "plate_corners": {
+        "top-left": [
+            10.801513671875,
+            10.549423217773438
+        ],
+        "top-right": [
+            38.968017578125,
+            10.04730224609375
+        ],
+        "bottom-right": [
+            38.9659423828125,
+            23.510169982910156
+        ],
+        "bottom-left": [
+            10.79949951171875,
+            24.012298583984375
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000005/lr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 49
+}

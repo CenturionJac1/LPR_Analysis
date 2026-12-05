@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GDU4H01",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            59,
+            5
+        ],
+        "bottom-right": [
+            59,
+            27
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003322/hr-001.png",
+    "imageHeight": 30,
+    "imageWidth": 62
+}

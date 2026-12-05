@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FVT4B55",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            55,
+            2
+        ],
+        "bottom-right": [
+            55,
+            23
+        ],
+        "bottom-left": [
+            3,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000946/hr-002.png",
+    "imageHeight": 27,
+    "imageWidth": 58
+}

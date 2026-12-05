@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SHH8C27",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            95,
+            2
+        ],
+        "bottom-right": [
+            95,
+            33
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002823/hr-001.png",
+    "imageHeight": 36,
+    "imageWidth": 98
+}

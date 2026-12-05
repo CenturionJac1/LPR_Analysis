@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AWH5C30",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            88,
+            2
+        ],
+        "bottom-right": [
+            88,
+            31
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004712/hr-003.png",
+    "imageHeight": 34,
+    "imageWidth": 91
+}

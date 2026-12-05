@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "DDZ5472",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            32,
+            3
+        ],
+        "bottom-right": [
+            32,
+            15
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001224/lr-004.png",
+    "imageHeight": 18,
+    "imageWidth": 35
+}

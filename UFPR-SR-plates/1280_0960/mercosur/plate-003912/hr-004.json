@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JEB1A69",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            60,
+            5
+        ],
+        "bottom-right": [
+            59,
+            29
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003912/hr-004.png",
+    "imageHeight": 32,
+    "imageWidth": 63
+}

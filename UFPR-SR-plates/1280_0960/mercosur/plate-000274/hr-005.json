@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEY5A90",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            54,
+            3
+        ],
+        "bottom-right": [
+            53,
+            24
+        ],
+        "bottom-left": [
+            2,
+            23
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000274/hr-005.png",
+    "imageHeight": 27,
+    "imageWidth": 57
+}

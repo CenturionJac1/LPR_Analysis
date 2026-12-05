@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCT4D10",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            32,
+            2
+        ],
+        "bottom-right": [
+            33,
+            12
+        ],
+        "bottom-left": [
+            2,
+            12
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005287/lr-004.png",
+    "imageHeight": 15,
+    "imageWidth": 36
+}

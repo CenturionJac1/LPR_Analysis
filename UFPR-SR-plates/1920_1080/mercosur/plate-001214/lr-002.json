@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCI8B81",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            49,
+            2
+        ],
+        "bottom-right": [
+            49,
+            19
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001214/lr-002.png",
+    "imageHeight": 22,
+    "imageWidth": 52
+}

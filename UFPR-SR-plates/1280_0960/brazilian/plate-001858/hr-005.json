@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AKC4500",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            63,
+            5
+        ],
+        "bottom-right": [
+            62,
+            28
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001858/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 66
+}

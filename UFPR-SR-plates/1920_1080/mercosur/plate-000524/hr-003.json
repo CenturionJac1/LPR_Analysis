@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QTL6B25",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            111,
+            5
+        ],
+        "bottom-right": [
+            110,
+            41
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000524/hr-003.png",
+    "imageHeight": 44,
+    "imageWidth": 114
+}

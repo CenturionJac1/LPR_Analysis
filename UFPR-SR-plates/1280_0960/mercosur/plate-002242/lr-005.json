@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ANO5I78",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            30,
+            2
+        ],
+        "bottom-right": [
+            30,
+            13
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002242/lr-005.png",
+    "imageHeight": 16,
+    "imageWidth": 33
+}

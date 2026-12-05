@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PAA4A28",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            93,
+            5
+        ],
+        "bottom-right": [
+            93,
+            34
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005150/hr-003.png",
+    "imageHeight": 37,
+    "imageWidth": 96
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ACZ7I17",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            52,
+            2
+        ],
+        "bottom-right": [
+            51,
+            24
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002484/hr-005.png",
+    "imageHeight": 27,
+    "imageWidth": 55
+}

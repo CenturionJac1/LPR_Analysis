@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SIC5J61",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            52,
+            2
+        ],
+        "bottom-right": [
+            52,
+            23
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002520/hr-005.png",
+    "imageHeight": 27,
+    "imageWidth": 55
+}

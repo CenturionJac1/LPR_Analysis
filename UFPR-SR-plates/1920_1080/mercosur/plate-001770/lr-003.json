@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JPC8B57",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            45,
+            2
+        ],
+        "bottom-right": [
+            45,
+            16
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001770/lr-003.png",
+    "imageHeight": 19,
+    "imageWidth": 48
+}

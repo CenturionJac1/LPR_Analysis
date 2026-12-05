@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AWK8G14",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            59,
+            2
+        ],
+        "bottom-right": [
+            59,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002034/hr-005.png",
+    "imageHeight": 29,
+    "imageWidth": 62
+}

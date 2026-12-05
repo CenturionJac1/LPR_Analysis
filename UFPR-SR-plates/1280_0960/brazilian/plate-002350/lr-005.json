@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MML2218",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            37,
+            3
+        ],
+        "bottom-right": [
+            37,
+            19
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002350/lr-005.png",
+    "imageHeight": 22,
+    "imageWidth": 40
+}

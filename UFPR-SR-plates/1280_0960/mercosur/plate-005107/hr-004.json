@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RDS0E20",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            58,
+            7
+        ],
+        "bottom-right": [
+            56,
+            31
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005107/hr-004.png",
+    "imageHeight": 34,
+    "imageWidth": 61
+}

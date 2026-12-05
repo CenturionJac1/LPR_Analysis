@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MGD2502",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            45,
+            3
+        ],
+        "bottom-right": [
+            44,
+            15
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001307/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 48
+}

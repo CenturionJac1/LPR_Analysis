@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEK7D86",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            78,
+            7
+        ],
+        "bottom-right": [
+            77,
+            39
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005192/hr-001.png",
+    "imageHeight": 42,
+    "imageWidth": 81
+}

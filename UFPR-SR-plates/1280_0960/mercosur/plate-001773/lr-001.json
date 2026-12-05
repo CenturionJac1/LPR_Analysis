@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QNP7A96",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            27,
+            4
+        ],
+        "bottom-right": [
+            26,
+            18
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001773/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 30
+}

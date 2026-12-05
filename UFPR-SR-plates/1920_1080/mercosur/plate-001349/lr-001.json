@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PAZ6A39",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            48,
+            3
+        ],
+        "bottom-right": [
+            48,
+            20
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001349/lr-001.png",
+    "imageHeight": 23,
+    "imageWidth": 51
+}

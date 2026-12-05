@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ISS7I97",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            34,
+            2
+        ],
+        "bottom-right": [
+            33,
+            17
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005500/lr-002.png",
+    "imageHeight": 20,
+    "imageWidth": 37
+}

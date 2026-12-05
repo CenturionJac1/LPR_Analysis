@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEV8D23",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            69,
+            3
+        ],
+        "bottom-right": [
+            68,
+            33
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003072/hr-003.png",
+    "imageHeight": 36,
+    "imageWidth": 72
+}

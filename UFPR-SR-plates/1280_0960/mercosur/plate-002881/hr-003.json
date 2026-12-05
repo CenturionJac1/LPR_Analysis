@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHJ3G90",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            75,
+            7
+        ],
+        "bottom-right": [
+            74,
+            36
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002881/hr-003.png",
+    "imageHeight": 39,
+    "imageWidth": 78
+}

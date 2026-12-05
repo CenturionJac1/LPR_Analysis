@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FLG1A92",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            32,
+            4
+        ],
+        "bottom-right": [
+            32,
+            16
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002667/lr-005.png",
+    "imageHeight": 19,
+    "imageWidth": 35
+}

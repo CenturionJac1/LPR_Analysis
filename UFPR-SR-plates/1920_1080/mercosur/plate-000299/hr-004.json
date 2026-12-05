@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCU4C32",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            103,
+            6
+        ],
+        "bottom-right": [
+            102,
+            35
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000299/hr-004.png",
+    "imageHeight": 38,
+    "imageWidth": 106
+}

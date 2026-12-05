@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAM8A94",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            28,
+            3
+        ],
+        "bottom-right": [
+            29,
+            14
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005596/lr-002.png",
+    "imageHeight": 17,
+    "imageWidth": 32
+}

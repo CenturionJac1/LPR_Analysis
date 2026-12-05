@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FFR4I57",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            73,
+            2
+        ],
+        "bottom-right": [
+            73,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002805/hr-005.png",
+    "imageHeight": 29,
+    "imageWidth": 76
+}

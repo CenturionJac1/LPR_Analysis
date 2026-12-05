@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AVK4742",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            74,
+            8
+        ],
+        "bottom-right": [
+            73,
+            47
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001910/hr-003.png",
+    "imageHeight": 50,
+    "imageWidth": 77
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ABM9C56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            78,
+            2
+        ],
+        "bottom-right": [
+            78,
+            29
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001526/hr-005.png",
+    "imageHeight": 32,
+    "imageWidth": 81
+}

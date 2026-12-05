@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEZ7G02",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            107,
+            5
+        ],
+        "bottom-right": [
+            107,
+            41
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005204/hr-003.png",
+    "imageHeight": 44,
+    "imageWidth": 110
+}

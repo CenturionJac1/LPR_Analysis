@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RUO2C49",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            32,
+            2
+        ],
+        "bottom-right": [
+            31,
+            14
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000702/lr-004.png",
+    "imageHeight": 17,
+    "imageWidth": 35
+}

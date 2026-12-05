@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFB7B39",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            46,
+            2
+        ],
+        "bottom-right": [
+            45,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004034/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 49
+}

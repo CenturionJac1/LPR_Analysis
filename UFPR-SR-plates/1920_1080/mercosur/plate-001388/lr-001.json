@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AAK5B11",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            42,
+            2
+        ],
+        "bottom-right": [
+            42,
+            17
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001388/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 45
+}

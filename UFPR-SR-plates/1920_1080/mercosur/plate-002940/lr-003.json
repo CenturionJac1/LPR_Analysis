@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHZ5C56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            49,
+            2
+        ],
+        "bottom-right": [
+            50,
+            17
+        ],
+        "bottom-left": [
+            3,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002940/lr-003.png",
+    "imageHeight": 20,
+    "imageWidth": 53
+}

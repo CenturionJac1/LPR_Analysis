@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "DFY2533",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            112,
+            5
+        ],
+        "bottom-right": [
+            112,
+            41
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002365/hr-004.png",
+    "imageHeight": 44,
+    "imageWidth": 115
+}

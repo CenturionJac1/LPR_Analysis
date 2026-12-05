@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GDT6F96",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            76,
+            2
+        ],
+        "bottom-right": [
+            76,
+            25
+        ],
+        "bottom-left": [
+            3,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004477/hr-005.png",
+    "imageHeight": 29,
+    "imageWidth": 79
+}

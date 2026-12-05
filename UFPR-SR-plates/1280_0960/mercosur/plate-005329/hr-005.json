@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "TAX3E62",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            69,
+            7
+        ],
+        "bottom-right": [
+            67,
+            35
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005329/hr-005.png",
+    "imageHeight": 38,
+    "imageWidth": 72
+}

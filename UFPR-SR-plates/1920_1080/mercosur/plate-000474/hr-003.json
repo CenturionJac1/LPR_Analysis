@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEF2G38",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            78,
+            4
+        ],
+        "bottom-right": [
+            78,
+            27
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000474/hr-003.png",
+    "imageHeight": 30,
+    "imageWidth": 81
+}

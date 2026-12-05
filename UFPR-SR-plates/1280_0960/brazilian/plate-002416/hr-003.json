@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AUX4552",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            71,
+            6
+        ],
+        "bottom-right": [
+            70,
+            35
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002416/hr-003.png",
+    "imageHeight": 38,
+    "imageWidth": 74
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "IUX9239",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            104,
+            2
+        ],
+        "bottom-right": [
+            103,
+            32
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002464/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 107
+}

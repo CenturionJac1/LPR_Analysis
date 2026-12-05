@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JBC3F25",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            68,
+            4
+        ],
+        "bottom-right": [
+            67,
+            33
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004026/hr-003.png",
+    "imageHeight": 36,
+    "imageWidth": 71
+}

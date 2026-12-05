@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVN6G72",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            92,
+            4
+        ],
+        "bottom-right": [
+            90,
+            35
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001138/hr-004.png",
+    "imageHeight": 38,
+    "imageWidth": 95
+}

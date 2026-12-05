@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ATT6J99",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            103,
+            9
+        ],
+        "bottom-right": [
+            101,
+            43
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003000/hr-004.png",
+    "imageHeight": 46,
+    "imageWidth": 106
+}

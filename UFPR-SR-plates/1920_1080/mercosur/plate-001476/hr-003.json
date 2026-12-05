@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZE2F78",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            106,
+            4
+        ],
+        "bottom-right": [
+            105,
+            39
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001476/hr-003.png",
+    "imageHeight": 42,
+    "imageWidth": 109
+}

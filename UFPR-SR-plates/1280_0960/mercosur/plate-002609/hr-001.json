@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFX5J84",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            64,
+            2
+        ],
+        "bottom-right": [
+            64,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002609/hr-001.png",
+    "imageHeight": 29,
+    "imageWidth": 67
+}

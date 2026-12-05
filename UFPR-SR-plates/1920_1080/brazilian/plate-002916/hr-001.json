@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ATN3985",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            84,
+            2
+        ],
+        "bottom-right": [
+            84,
+            31
+        ],
+        "bottom-left": [
+            3,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002916/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 87
+}

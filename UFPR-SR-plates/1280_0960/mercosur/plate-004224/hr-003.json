@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFJ7B68",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            72,
+            7
+        ],
+        "bottom-right": [
+            69,
+            38
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004224/hr-003.png",
+    "imageHeight": 41,
+    "imageWidth": 75
+}

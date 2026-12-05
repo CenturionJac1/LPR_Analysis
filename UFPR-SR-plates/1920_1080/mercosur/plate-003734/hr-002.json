@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BIK5C71",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            92,
+            2
+        ],
+        "bottom-right": [
+            91,
+            32
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003734/hr-002.png",
+    "imageHeight": 35,
+    "imageWidth": 95
+}

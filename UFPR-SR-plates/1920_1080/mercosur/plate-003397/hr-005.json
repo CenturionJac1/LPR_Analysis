@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RDX2C29",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            103,
+            3
+        ],
+        "bottom-right": [
+            103,
+            34
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003397/hr-005.png",
+    "imageHeight": 37,
+    "imageWidth": 106
+}

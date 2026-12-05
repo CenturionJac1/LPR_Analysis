@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EVG2I61",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            53,
+            3
+        ],
+        "bottom-right": [
+            53,
+            19
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000075/lr-005.png",
+    "imageHeight": 22,
+    "imageWidth": 56
+}

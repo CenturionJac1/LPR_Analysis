@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWM8816",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            77,
+            8
+        ],
+        "bottom-right": [
+            76,
+            41
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001414/hr-003.png",
+    "imageHeight": 44,
+    "imageWidth": 80
+}

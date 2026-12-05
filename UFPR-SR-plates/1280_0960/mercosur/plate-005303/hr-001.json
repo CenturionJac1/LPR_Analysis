@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BYW7J74",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            73,
+            6
+        ],
+        "bottom-right": [
+            73,
+            38
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005303/hr-001.png",
+    "imageHeight": 41,
+    "imageWidth": 76
+}

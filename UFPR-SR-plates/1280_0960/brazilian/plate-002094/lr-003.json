@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AUX7512",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            30,
+            3
+        ],
+        "bottom-right": [
+            30,
+            16
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002094/lr-003.png",
+    "imageHeight": 19,
+    "imageWidth": 33
+}

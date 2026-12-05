@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVM8I18",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            57,
+            2
+        ],
+        "bottom-right": [
+            58,
+            25
+        ],
+        "bottom-left": [
+            3,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002374/hr-004.png",
+    "imageHeight": 29,
+    "imageWidth": 61
+}

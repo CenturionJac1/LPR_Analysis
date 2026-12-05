@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GKF1J13",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            55,
+            2
+        ],
+        "bottom-right": [
+            56,
+            25
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000533/hr-003.png",
+    "imageHeight": 29,
+    "imageWidth": 59
+}

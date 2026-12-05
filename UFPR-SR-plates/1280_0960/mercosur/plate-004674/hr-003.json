@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEO4D65",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            71,
+            5
+        ],
+        "bottom-right": [
+            70,
+            33
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004674/hr-003.png",
+    "imageHeight": 36,
+    "imageWidth": 74
+}

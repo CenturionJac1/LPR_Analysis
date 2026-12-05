@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QIL8B39",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            24,
+            3
+        ],
+        "bottom-right": [
+            24,
+            16
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003120/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 27
+}

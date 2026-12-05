@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BBQ2A48",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            57,
+            4
+        ],
+        "bottom-right": [
+            57,
+            30
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003547/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 60
+}

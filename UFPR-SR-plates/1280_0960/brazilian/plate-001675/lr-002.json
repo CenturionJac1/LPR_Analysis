@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MCU3969",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            28,
+            3
+        ],
+        "bottom-right": [
+            27,
+            13
+        ],
+        "bottom-left": [
+            2,
+            12
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001675/lr-002.png",
+    "imageHeight": 16,
+    "imageWidth": 31
+}

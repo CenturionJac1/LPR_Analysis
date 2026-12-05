@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEX5C90",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            49,
+            2
+        ],
+        "bottom-right": [
+            49,
+            19
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003364/lr-002.png",
+    "imageHeight": 22,
+    "imageWidth": 52
+}

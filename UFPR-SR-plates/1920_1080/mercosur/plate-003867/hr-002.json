@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QES3C62",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            112,
+            5
+        ],
+        "bottom-right": [
+            112,
+            40
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003867/hr-002.png",
+    "imageHeight": 43,
+    "imageWidth": 115
+}

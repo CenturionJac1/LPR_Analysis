@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEW9J50",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            63,
+            3
+        ],
+        "bottom-right": [
+            63,
+            28
+        ],
+        "bottom-left": [
+            3,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003473/hr-003.png",
+    "imageHeight": 31,
+    "imageWidth": 66
+}

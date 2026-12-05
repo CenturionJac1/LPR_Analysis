@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "TAK5B67",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            67,
+            3
+        ],
+        "bottom-right": [
+            67,
+            28
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002759/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 70
+}

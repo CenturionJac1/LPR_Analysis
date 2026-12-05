@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEM8E28",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            34,
+            2
+        ],
+        "bottom-right": [
+            34,
+            15
+        ],
+        "bottom-left": [
+            3,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005706/lr-005.png",
+    "imageHeight": 18,
+    "imageWidth": 37
+}

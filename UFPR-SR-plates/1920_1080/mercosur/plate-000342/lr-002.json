@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EQL5A50",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            49,
+            3
+        ],
+        "bottom-right": [
+            50,
+            19
+        ],
+        "bottom-left": [
+            2,
+            20
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000342/lr-002.png",
+    "imageHeight": 23,
+    "imageWidth": 53
+}

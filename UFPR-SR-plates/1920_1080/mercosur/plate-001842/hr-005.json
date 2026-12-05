@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FXE6I92",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            104,
+            8
+        ],
+        "bottom-right": [
+            102,
+            39
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001842/hr-005.png",
+    "imageHeight": 42,
+    "imageWidth": 107
+}

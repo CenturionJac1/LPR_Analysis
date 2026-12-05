@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ALW1J85",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            110,
+            3
+        ],
+        "bottom-right": [
+            112,
+            40
+        ],
+        "bottom-left": [
+            4,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000417/hr-003.png",
+    "imageHeight": 43,
+    "imageWidth": 115
+}

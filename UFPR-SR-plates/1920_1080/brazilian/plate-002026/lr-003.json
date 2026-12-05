@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BCQ1920",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            51,
+            2
+        ],
+        "bottom-right": [
+            50,
+            18
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002026/lr-003.png",
+    "imageHeight": 22,
+    "imageWidth": 54
+}

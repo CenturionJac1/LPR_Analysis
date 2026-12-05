@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RDX2D29",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            52,
+            2
+        ],
+        "bottom-right": [
+            52,
+            18
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001364/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 55
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BBY2390",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            59,
+            2
+        ],
+        "bottom-right": [
+            57,
+            25
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001139/hr-001.png",
+    "imageHeight": 29,
+    "imageWidth": 62
+}

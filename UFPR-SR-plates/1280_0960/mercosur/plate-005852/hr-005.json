@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "OQC6J55",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            68,
+            2
+        ],
+        "bottom-right": [
+            68,
+            27
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005852/hr-005.png",
+    "imageHeight": 30,
+    "imageWidth": 71
+}

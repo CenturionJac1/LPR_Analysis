@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "LTG9H21",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            77,
+            2
+        ],
+        "bottom-right": [
+            78,
+            24
+        ],
+        "bottom-left": [
+            4,
+            25
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001035/hr-003.png",
+    "imageHeight": 28,
+    "imageWidth": 81
+}

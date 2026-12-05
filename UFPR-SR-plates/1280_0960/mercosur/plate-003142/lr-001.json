@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QMU7B72",
+    "plate_corners": {
+        "top-left": [
+            2,
+            5
+        ],
+        "top-right": [
+            38,
+            2
+        ],
+        "bottom-right": [
+            39,
+            16
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003142/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 42
+}

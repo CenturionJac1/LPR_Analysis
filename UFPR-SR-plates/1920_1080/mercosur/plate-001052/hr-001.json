@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RVV8G15",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            118,
+            4
+        ],
+        "bottom-right": [
+            117,
+            44
+        ],
+        "bottom-left": [
+            2,
+            42
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001052/hr-001.png",
+    "imageHeight": 47,
+    "imageWidth": 121
+}

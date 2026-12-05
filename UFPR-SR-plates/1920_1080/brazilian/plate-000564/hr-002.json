@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ANC2495",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            98,
+            5
+        ],
+        "bottom-right": [
+            95,
+            39
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000564/hr-002.png",
+    "imageHeight": 42,
+    "imageWidth": 101
+}

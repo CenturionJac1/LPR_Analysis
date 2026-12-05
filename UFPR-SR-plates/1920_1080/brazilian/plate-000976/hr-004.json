@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "GIM4305",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            79,
+            2
+        ],
+        "bottom-right": [
+            79,
+            32
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000976/hr-004.png",
+    "imageHeight": 37,
+    "imageWidth": 82
+}

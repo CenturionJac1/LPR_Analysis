@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ADS5545",
+    "plate_corners": {
+        "top-left": [
+            6,
+            2
+        ],
+        "top-right": [
+            68,
+            6
+        ],
+        "bottom-right": [
+            65,
+            34
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002142/hr-003.png",
+    "imageHeight": 37,
+    "imageWidth": 71
+}

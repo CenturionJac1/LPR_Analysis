@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "COD6J56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            103,
+            5
+        ],
+        "bottom-right": [
+            102,
+            36
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000533/hr-005.png",
+    "imageHeight": 39,
+    "imageWidth": 106
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SHV2G18",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            52,
+            3
+        ],
+        "bottom-right": [
+            52,
+            22
+        ],
+        "bottom-left": [
+            2,
+            21
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004389/lr-002.png",
+    "imageHeight": 25,
+    "imageWidth": 55
+}

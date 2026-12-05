@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "JAB2G97",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            30,
+            2
+        ],
+        "bottom-right": [
+            30,
+            15
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003452/lr-005.png",
+    "imageHeight": 19,
+    "imageWidth": 33
+}

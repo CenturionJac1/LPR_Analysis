@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FUK8651",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            81,
+            2
+        ],
+        "bottom-right": [
+            83,
+            27
+        ],
+        "bottom-left": [
+            4,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002813/hr-004.png",
+    "imageHeight": 31,
+    "imageWidth": 86
+}

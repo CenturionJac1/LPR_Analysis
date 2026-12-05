@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AMO8007",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            36,
+            2
+        ],
+        "bottom-right": [
+            37,
+            15
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002694/lr-005.png",
+    "imageHeight": 19,
+    "imageWidth": 40
+}

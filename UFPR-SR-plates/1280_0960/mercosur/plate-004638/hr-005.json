@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EDD8I72",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            67,
+            6
+        ],
+        "bottom-right": [
+            67,
+            31
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004638/hr-005.png",
+    "imageHeight": 34,
+    "imageWidth": 70
+}

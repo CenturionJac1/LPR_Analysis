@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "DZI5C12",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            80,
+            2
+        ],
+        "bottom-right": [
+            79,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003550/hr-005.png",
+    "imageHeight": 29,
+    "imageWidth": 83
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "KVQ7568",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            45,
+            4
+        ],
+        "bottom-right": [
+            45,
+            19
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002661/lr-001.png",
+    "imageHeight": 22,
+    "imageWidth": 48
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAW8A90",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            35,
+            2
+        ],
+        "bottom-right": [
+            35,
+            15
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005719/lr-001.png",
+    "imageHeight": 18,
+    "imageWidth": 38
+}

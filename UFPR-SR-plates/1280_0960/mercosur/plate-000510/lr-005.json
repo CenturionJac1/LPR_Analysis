@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFG9A25",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            28,
+            3
+        ],
+        "bottom-right": [
+            28,
+            13
+        ],
+        "bottom-left": [
+            2,
+            12
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000510/lr-005.png",
+    "imageHeight": 16,
+    "imageWidth": 31
+}

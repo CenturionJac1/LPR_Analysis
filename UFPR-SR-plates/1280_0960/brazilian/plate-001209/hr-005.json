@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "IBN1889",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            64,
+            2
+        ],
+        "bottom-right": [
+            64,
+            29
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001209/hr-005.png",
+    "imageHeight": 32,
+    "imageWidth": 67
+}

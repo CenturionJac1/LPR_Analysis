@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ARQ1366",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            26,
+            2
+        ],
+        "bottom-right": [
+            26,
+            16
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000548/lr-002.png",
+    "imageHeight": 20,
+    "imageWidth": 29
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ALB1033",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            80,
+            2
+        ],
+        "bottom-right": [
+            80,
+            28
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001519/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 83
+}

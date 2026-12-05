@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ITL0485",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            39,
+            2
+        ],
+        "bottom-right": [
+            40,
+            18
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001585/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 43
+}

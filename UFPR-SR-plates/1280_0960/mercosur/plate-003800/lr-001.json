@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAE3J01",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            32,
+            4
+        ],
+        "bottom-right": [
+            33,
+            18
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003800/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 36
+}

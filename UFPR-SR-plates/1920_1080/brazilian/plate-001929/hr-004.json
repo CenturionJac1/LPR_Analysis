@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "APP4363",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            102,
+            3
+        ],
+        "bottom-right": [
+            102,
+            37
+        ],
+        "bottom-left": [
+            3,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001929/hr-004.png",
+    "imageHeight": 40,
+    "imageWidth": 105
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AOM1C63",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            47,
+            2
+        ],
+        "bottom-right": [
+            47,
+            18
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003798/lr-005.png",
+    "imageHeight": 21,
+    "imageWidth": 50
+}

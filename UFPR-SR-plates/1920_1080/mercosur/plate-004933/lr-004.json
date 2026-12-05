@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDG3G75",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            51,
+            3
+        ],
+        "bottom-right": [
+            51,
+            19
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004933/lr-004.png",
+    "imageHeight": 22,
+    "imageWidth": 54
+}

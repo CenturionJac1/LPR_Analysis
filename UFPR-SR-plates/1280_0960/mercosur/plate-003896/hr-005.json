@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "LOE2J83",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            59,
+            4
+        ],
+        "bottom-right": [
+            58,
+            25
+        ],
+        "bottom-left": [
+            2,
+            23
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003896/hr-005.png",
+    "imageHeight": 28,
+    "imageWidth": 62
+}

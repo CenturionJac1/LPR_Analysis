@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDG3B92",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            93,
+            4
+        ],
+        "bottom-right": [
+            92,
+            32
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003183/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 96
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ARK5I56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            62,
+            2
+        ],
+        "bottom-right": [
+            62,
+            28
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001880/hr-002.png",
+    "imageHeight": 33,
+    "imageWidth": 65
+}

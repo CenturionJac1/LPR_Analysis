@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "TAI3D78",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            31,
+            3
+        ],
+        "bottom-right": [
+            31,
+            16
+        ],
+        "bottom-left": [
+            3,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003837/lr-002.png",
+    "imageHeight": 19,
+    "imageWidth": 34
+}

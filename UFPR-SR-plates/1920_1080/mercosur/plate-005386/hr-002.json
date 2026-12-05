@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QMA9C45",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            95,
+            4
+        ],
+        "bottom-right": [
+            95,
+            37
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005386/hr-002.png",
+    "imageHeight": 40,
+    "imageWidth": 98
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAR4H83",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            43,
+            2
+        ],
+        "bottom-right": [
+            43,
+            17
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004600/lr-004.png",
+    "imageHeight": 21,
+    "imageWidth": 46
+}

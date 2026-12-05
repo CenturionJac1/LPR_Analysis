@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFK1D48",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            96,
+            4
+        ],
+        "bottom-right": [
+            95,
+            34
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003379/hr-002.png",
+    "imageHeight": 37,
+    "imageWidth": 99
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RSX1A80",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            56,
+            2
+        ],
+        "bottom-right": [
+            56,
+            24
+        ],
+        "bottom-left": [
+            2,
+            23
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000016/hr-005.png",
+    "imageHeight": 27,
+    "imageWidth": 59
+}

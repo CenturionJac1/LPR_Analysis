@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AQG4A94",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            110,
+            6
+        ],
+        "bottom-right": [
+            109,
+            39
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003489/hr-002.png",
+    "imageHeight": 42,
+    "imageWidth": 113
+}

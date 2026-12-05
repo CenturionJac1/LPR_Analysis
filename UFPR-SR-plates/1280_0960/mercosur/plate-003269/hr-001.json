@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PZZ4B75",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            75,
+            7
+        ],
+        "bottom-right": [
+            74,
+            40
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003269/hr-001.png",
+    "imageHeight": 43,
+    "imageWidth": 78
+}

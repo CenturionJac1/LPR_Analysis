@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEA1C05",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            81,
+            2
+        ],
+        "bottom-right": [
+            81,
+            30
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001447/hr-004.png",
+    "imageHeight": 33,
+    "imageWidth": 84
+}

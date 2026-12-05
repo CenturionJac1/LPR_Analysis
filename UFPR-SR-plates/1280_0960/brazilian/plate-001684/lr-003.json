@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AVK4742",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            42,
+            4
+        ],
+        "bottom-right": [
+            40,
+            24
+        ],
+        "bottom-left": [
+            2,
+            22
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001684/lr-003.png",
+    "imageHeight": 27,
+    "imageWidth": 45
+}

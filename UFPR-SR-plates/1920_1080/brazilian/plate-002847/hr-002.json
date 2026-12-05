@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWG1702",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            114,
+            9
+        ],
+        "bottom-right": [
+            113,
+            48
+        ],
+        "bottom-left": [
+            2,
+            42
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002847/hr-002.png",
+    "imageHeight": 51,
+    "imageWidth": 117
+}

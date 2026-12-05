@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "NEC5657",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            114,
+            7
+        ],
+        "bottom-right": [
+            111,
+            43
+        ],
+        "bottom-left": [
+            2,
+            42
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000043/hr-001.png",
+    "imageHeight": 46,
+    "imageWidth": 117
+}

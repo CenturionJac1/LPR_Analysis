@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "APJ2J35",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            58,
+            6
+        ],
+        "bottom-right": [
+            57,
+            28
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004320/hr-002.png",
+    "imageHeight": 31,
+    "imageWidth": 61
+}

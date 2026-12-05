@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAG9F09",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            57,
+            2
+        ],
+        "bottom-right": [
+            56,
+            27
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000472/hr-002.png",
+    "imageHeight": 32,
+    "imageWidth": 60
+}

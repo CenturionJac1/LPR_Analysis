@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "MIQ8H39",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            115,
+            7
+        ],
+        "bottom-right": [
+            114,
+            44
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002903/hr-001.png",
+    "imageHeight": 47,
+    "imageWidth": 118
+}

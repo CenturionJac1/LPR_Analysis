@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QNJ8D92",
+    "plate_corners": {
+        "top-left": [
+            4,
+            5
+        ],
+        "top-right": [
+            60,
+            2
+        ],
+        "bottom-right": [
+            58,
+            27
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000973/hr-004.png",
+    "imageHeight": 33,
+    "imageWidth": 63
+}

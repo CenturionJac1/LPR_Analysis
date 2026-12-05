@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QIB5G11",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            53,
+            2
+        ],
+        "bottom-right": [
+            53,
+            19
+        ],
+        "bottom-left": [
+            3,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001607/lr-005.png",
+    "imageHeight": 22,
+    "imageWidth": 56
+}

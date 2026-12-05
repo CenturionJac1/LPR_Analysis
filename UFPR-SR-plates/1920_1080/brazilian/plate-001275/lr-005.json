@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BCB1786",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            47,
+            2
+        ],
+        "bottom-right": [
+            46,
+            21
+        ],
+        "bottom-left": [
+            2,
+            21
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001275/lr-005.png",
+    "imageHeight": 24,
+    "imageWidth": 50
+}

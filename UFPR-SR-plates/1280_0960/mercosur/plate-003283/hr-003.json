@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GDB5A87",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            73,
+            4
+        ],
+        "bottom-right": [
+            72,
+            35
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003283/hr-003.png",
+    "imageHeight": 38,
+    "imageWidth": 76
+}

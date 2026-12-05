@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEL6A85",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            112,
+            5
+        ],
+        "bottom-right": [
+            112,
+            43
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000413/hr-001.png",
+    "imageHeight": 46,
+    "imageWidth": 115
+}

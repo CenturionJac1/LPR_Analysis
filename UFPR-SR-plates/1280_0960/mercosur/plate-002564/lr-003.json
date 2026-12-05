@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PSZ4C62",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            32,
+            2
+        ],
+        "bottom-right": [
+            32,
+            16
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002564/lr-003.png",
+    "imageHeight": 20,
+    "imageWidth": 35
+}

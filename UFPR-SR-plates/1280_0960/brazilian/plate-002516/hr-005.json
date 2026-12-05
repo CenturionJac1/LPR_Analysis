@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "KNO5372",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            66,
+            6
+        ],
+        "bottom-right": [
+            66,
+            30
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002516/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 69
+}

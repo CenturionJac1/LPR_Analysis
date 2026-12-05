@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ATG7170",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            54,
+            2
+        ],
+        "bottom-right": [
+            55,
+            27
+        ],
+        "bottom-left": [
+            3,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000238/hr-005.png",
+    "imageHeight": 30,
+    "imageWidth": 58
+}

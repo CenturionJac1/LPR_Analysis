@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCM3J56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            42,
+            2
+        ],
+        "bottom-right": [
+            42,
+            14
+        ],
+        "bottom-left": [
+            3,
+            14
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004966/lr-002.png",
+    "imageHeight": 17,
+    "imageWidth": 45
+}

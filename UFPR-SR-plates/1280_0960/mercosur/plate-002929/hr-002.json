@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "NEB7G33",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            71,
+            6
+        ],
+        "bottom-right": [
+            70,
+            35
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002929/hr-002.png",
+    "imageHeight": 38,
+    "imageWidth": 74
+}

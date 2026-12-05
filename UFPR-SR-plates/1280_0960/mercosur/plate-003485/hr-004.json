@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PWI8H28",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            69,
+            3
+        ],
+        "bottom-right": [
+            69,
+            32
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003485/hr-004.png",
+    "imageHeight": 35,
+    "imageWidth": 72
+}

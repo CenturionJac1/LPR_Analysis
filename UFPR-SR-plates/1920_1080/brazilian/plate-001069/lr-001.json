@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BAP2271",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            44,
+            3
+        ],
+        "bottom-right": [
+            44,
+            20
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001069/lr-001.png",
+    "imageHeight": 23,
+    "imageWidth": 47
+}

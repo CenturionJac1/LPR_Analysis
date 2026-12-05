@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GOT8I94",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            65,
+            4
+        ],
+        "bottom-right": [
+            68,
+            29
+        ],
+        "bottom-left": [
+            6,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002239/hr-002.png",
+    "imageHeight": 32,
+    "imageWidth": 71
+}

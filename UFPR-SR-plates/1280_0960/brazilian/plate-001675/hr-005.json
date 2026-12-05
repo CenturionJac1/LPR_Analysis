@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MCU3969",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            69,
+            5
+        ],
+        "bottom-right": [
+            69,
+            30
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001675/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 72
+}

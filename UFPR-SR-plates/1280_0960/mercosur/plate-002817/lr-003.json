@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZB6B40",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            36,
+            2
+        ],
+        "bottom-right": [
+            37,
+            19
+        ],
+        "bottom-left": [
+            3,
+            19
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002817/lr-003.png",
+    "imageHeight": 22,
+    "imageWidth": 40
+}

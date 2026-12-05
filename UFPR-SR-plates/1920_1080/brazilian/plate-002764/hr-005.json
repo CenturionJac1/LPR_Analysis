@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "HCA5842",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            73,
+            3
+        ],
+        "bottom-right": [
+            73,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002764/hr-005.png",
+    "imageHeight": 29,
+    "imageWidth": 76
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ARY2861",
+    "plate_corners": {
+        "top-left": [
+            2,
+            5
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            31,
+            15
+        ],
+        "bottom-left": [
+            4,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001038/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 34
+}

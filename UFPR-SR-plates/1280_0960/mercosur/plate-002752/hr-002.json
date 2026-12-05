@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCN7H85",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            74,
+            3
+        ],
+        "bottom-right": [
+            74,
+            34
+        ],
+        "bottom-left": [
+            3,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002752/hr-002.png",
+    "imageHeight": 37,
+    "imageWidth": 77
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDS4B99",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            113,
+            3
+        ],
+        "bottom-right": [
+            113,
+            40
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002457/hr-001.png",
+    "imageHeight": 43,
+    "imageWidth": 116
+}

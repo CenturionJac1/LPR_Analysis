@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEP6A80",
+    "plate_corners": {
+        "top-left": [
+            3,
+            5
+        ],
+        "top-right": [
+            35,
+            2
+        ],
+        "bottom-right": [
+            35,
+            17
+        ],
+        "bottom-left": [
+            2,
+            20
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003236/lr-002.png",
+    "imageHeight": 23,
+    "imageWidth": 38
+}

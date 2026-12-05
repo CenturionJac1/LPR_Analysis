@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AWN7I87",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            104,
+            5
+        ],
+        "bottom-right": [
+            102,
+            40
+        ],
+        "bottom-left": [
+            2,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000482/hr-005.png",
+    "imageHeight": 43,
+    "imageWidth": 107
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZS4G45",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            49,
+            3
+        ],
+        "bottom-right": [
+            48,
+            20
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000821/lr-004.png",
+    "imageHeight": 23,
+    "imageWidth": 52
+}

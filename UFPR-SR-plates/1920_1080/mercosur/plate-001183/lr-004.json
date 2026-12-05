@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDD6I22",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            42,
+            2
+        ],
+        "bottom-right": [
+            43,
+            19
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001183/lr-004.png",
+    "imageHeight": 22,
+    "imageWidth": 46
+}

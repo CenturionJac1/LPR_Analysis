@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "API3D88",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            56,
+            2
+        ],
+        "bottom-right": [
+            56,
+            27
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000871/hr-001.png",
+    "imageHeight": 32,
+    "imageWidth": 59
+}

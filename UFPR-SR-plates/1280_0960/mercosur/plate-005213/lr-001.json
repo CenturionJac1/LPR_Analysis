@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "LRD9I40",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            30,
+            2
+        ],
+        "bottom-right": [
+            31,
+            15
+        ],
+        "bottom-left": [
+            4,
+            17
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005213/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 34
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BAT4023",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            110,
+            6
+        ],
+        "bottom-right": [
+            108,
+            43
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002765/hr-004.png",
+    "imageHeight": 46,
+    "imageWidth": 113
+}

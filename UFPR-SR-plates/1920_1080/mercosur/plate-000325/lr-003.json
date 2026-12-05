@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHT5F80",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            41,
+            4
+        ],
+        "bottom-right": [
+            39,
+            18
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000325/lr-003.png",
+    "imageHeight": 21,
+    "imageWidth": 44
+}

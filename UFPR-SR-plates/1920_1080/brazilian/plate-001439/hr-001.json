@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ELB6423",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            114,
+            4
+        ],
+        "bottom-right": [
+            114,
+            46
+        ],
+        "bottom-left": [
+            2,
+            44
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001439/hr-001.png",
+    "imageHeight": 49,
+    "imageWidth": 117
+}

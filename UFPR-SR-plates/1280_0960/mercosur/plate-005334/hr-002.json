@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVW5G88",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            63,
+            6
+        ],
+        "bottom-right": [
+            63,
+            31
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005334/hr-002.png",
+    "imageHeight": 34,
+    "imageWidth": 66
+}

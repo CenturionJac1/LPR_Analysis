@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVS5C27",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            61,
+            2
+        ],
+        "bottom-right": [
+            61,
+            24
+        ],
+        "bottom-left": [
+            3,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002295/hr-001.png",
+    "imageHeight": 29,
+    "imageWidth": 64
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHA8F95",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            89,
+            2
+        ],
+        "bottom-right": [
+            88,
+            31
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004707/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 92
+}

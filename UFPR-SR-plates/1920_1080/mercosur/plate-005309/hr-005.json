@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "NJM3A30",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            88,
+            3
+        ],
+        "bottom-right": [
+            88,
+            28
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005309/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 91
+}

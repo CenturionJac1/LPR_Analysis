@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BET8491",
+    "plate_corners": {
+        "top-left": [
+            4,
+            3
+        ],
+        "top-right": [
+            90,
+            2
+        ],
+        "bottom-right": [
+            89,
+            32
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001837/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 93
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RVJ4D65",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            49,
+            4
+        ],
+        "bottom-right": [
+            48,
+            21
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000693/lr-004.png",
+    "imageHeight": 24,
+    "imageWidth": 52
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "KZH9C32",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            51,
+            2
+        ],
+        "bottom-right": [
+            51,
+            24
+        ],
+        "bottom-left": [
+            3,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001514/hr-005.png",
+    "imageHeight": 28,
+    "imageWidth": 54
+}

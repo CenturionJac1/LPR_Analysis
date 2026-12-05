@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AJU4102",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            117,
+            5
+        ],
+        "bottom-right": [
+            116,
+            44
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002590/hr-002.png",
+    "imageHeight": 47,
+    "imageWidth": 120
+}

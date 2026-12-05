@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "DYL1B73",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            53,
+            2
+        ],
+        "bottom-right": [
+            54,
+            22
+        ],
+        "bottom-left": [
+            3,
+            22
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001623/hr-005.png",
+    "imageHeight": 25,
+    "imageWidth": 57
+}

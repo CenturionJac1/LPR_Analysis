@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEN4773",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            60,
+            3
+        ],
+        "bottom-right": [
+            60,
+            28
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000634/hr-003.png",
+    "imageHeight": 31,
+    "imageWidth": 63
+}

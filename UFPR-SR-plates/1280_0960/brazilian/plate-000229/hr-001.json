@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AGK4022",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            61,
+            2
+        ],
+        "bottom-right": [
+            61,
+            27
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000229/hr-001.png",
+    "imageHeight": 30,
+    "imageWidth": 64
+}

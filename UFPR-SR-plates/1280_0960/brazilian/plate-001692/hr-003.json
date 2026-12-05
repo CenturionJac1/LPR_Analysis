@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "PWL5654",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            76,
+            7
+        ],
+        "bottom-right": [
+            74,
+            34
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001692/hr-003.png",
+    "imageHeight": 37,
+    "imageWidth": 79
+}

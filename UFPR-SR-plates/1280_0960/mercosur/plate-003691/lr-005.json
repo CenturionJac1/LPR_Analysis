@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ANS1J37",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            26,
+            2
+        ],
+        "bottom-right": [
+            26,
+            13
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003691/lr-005.png",
+    "imageHeight": 18,
+    "imageWidth": 29
+}

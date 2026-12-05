@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PVS1I29",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            45,
+            3
+        ],
+        "bottom-right": [
+            45,
+            16
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003804/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 48
+}

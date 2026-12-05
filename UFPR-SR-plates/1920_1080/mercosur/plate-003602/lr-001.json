@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RVG7F42",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            46,
+            3
+        ],
+        "bottom-right": [
+            45,
+            17
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003602/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 49
+}

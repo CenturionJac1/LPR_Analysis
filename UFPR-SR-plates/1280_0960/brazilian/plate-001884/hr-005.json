@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "QIW5072",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            54,
+            6
+        ],
+        "bottom-right": [
+            53,
+            28
+        ],
+        "bottom-left": [
+            2,
+            24
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001884/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 57
+}

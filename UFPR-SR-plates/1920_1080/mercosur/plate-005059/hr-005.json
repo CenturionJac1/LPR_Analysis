@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AXA8J43",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            97,
+            4
+        ],
+        "bottom-right": [
+            96,
+            34
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005059/hr-005.png",
+    "imageHeight": 37,
+    "imageWidth": 100
+}

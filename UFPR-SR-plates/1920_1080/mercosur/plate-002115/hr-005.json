@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AYT6E55",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            103,
+            6
+        ],
+        "bottom-right": [
+            102,
+            37
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002115/hr-005.png",
+    "imageHeight": 40,
+    "imageWidth": 106
+}

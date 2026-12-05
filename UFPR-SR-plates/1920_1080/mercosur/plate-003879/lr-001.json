@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "MDN6G24",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            47,
+            3
+        ],
+        "bottom-right": [
+            47,
+            19
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003879/lr-001.png",
+    "imageHeight": 22,
+    "imageWidth": 50
+}

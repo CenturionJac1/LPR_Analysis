@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "DUR3J36",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            107,
+            6
+        ],
+        "bottom-right": [
+            107,
+            42
+        ],
+        "bottom-left": [
+            3,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004427/hr-002.png",
+    "imageHeight": 45,
+    "imageWidth": 110
+}

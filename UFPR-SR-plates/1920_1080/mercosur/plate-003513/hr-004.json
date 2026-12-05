@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "HJF9C45",
+    "plate_corners": {
+        "top-left": [
+            2,
+            5
+        ],
+        "top-right": [
+            84,
+            2
+        ],
+        "bottom-right": [
+            83,
+            30
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003513/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 87
+}

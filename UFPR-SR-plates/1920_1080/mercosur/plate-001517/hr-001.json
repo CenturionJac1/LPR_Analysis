@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AXL6C32",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            108,
+            6
+        ],
+        "bottom-right": [
+            108,
+            41
+        ],
+        "bottom-left": [
+            3,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001517/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 111
+}

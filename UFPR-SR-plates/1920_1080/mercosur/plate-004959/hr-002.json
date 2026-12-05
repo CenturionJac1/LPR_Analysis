@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EIW3C30",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            113,
+            6
+        ],
+        "bottom-right": [
+            113,
+            43
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004959/hr-002.png",
+    "imageHeight": 46,
+    "imageWidth": 116
+}

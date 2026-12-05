@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MRP1203",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            98,
+            4
+        ],
+        "bottom-right": [
+            97,
+            39
+        ],
+        "bottom-left": [
+            2,
+            38
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002053/hr-005.png",
+    "imageHeight": 42,
+    "imageWidth": 101
+}

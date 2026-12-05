@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SUZ5A30",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            30,
+            14
+        ],
+        "bottom-left": [
+            4,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001516/lr-004.png",
+    "imageHeight": 17,
+    "imageWidth": 33
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MIM0541",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            74,
+            8
+        ],
+        "bottom-right": [
+            71,
+            39
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001356/hr-003.png",
+    "imageHeight": 42,
+    "imageWidth": 77
+}

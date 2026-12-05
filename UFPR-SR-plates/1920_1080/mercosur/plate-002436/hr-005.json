@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEV3D89",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            79,
+            2
+        ],
+        "bottom-right": [
+            78,
+            26
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002436/hr-005.png",
+    "imageHeight": 30,
+    "imageWidth": 82
+}

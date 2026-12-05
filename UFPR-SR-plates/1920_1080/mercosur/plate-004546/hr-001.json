@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "NDW8I81",
+    "plate_corners": {
+        "top-left": [
+            3,
+            5
+        ],
+        "top-right": [
+            89,
+            2
+        ],
+        "bottom-right": [
+            90,
+            32
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004546/hr-001.png",
+    "imageHeight": 38,
+    "imageWidth": 93
+}

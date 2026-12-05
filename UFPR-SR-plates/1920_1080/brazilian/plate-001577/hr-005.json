@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ABM1740",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            71,
+            2
+        ],
+        "bottom-right": [
+            72,
+            28
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001577/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 75
+}

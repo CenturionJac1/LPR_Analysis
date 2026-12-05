@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEG1235",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            79,
+            6
+        ],
+        "bottom-right": [
+            77,
+            41
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001591/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 82
+}

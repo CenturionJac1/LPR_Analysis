@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDT6A79",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            57,
+            3
+        ],
+        "bottom-right": [
+            59,
+            25
+        ],
+        "bottom-left": [
+            3,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002226/hr-004.png",
+    "imageHeight": 28,
+    "imageWidth": 62
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "OEP1B74",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            81,
+            6
+        ],
+        "bottom-right": [
+            79,
+            32
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001094/hr-005.png",
+    "imageHeight": 35,
+    "imageWidth": 84
+}

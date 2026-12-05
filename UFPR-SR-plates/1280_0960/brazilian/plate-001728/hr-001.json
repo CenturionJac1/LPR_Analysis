@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "EYH5237",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            79,
+            7
+        ],
+        "bottom-right": [
+            76,
+            38
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001728/hr-001.png",
+    "imageHeight": 41,
+    "imageWidth": 82
+}

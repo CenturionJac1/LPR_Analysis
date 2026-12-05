@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QOC2I50",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            87,
+            2
+        ],
+        "bottom-right": [
+            87,
+            30
+        ],
+        "bottom-left": [
+            3,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002704/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 90
+}

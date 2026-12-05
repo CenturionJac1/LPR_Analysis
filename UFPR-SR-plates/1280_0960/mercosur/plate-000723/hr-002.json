@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FUB4G99",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            63,
+            4
+        ],
+        "bottom-right": [
+            63,
+            31
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000723/hr-002.png",
+    "imageHeight": 34,
+    "imageWidth": 66
+}

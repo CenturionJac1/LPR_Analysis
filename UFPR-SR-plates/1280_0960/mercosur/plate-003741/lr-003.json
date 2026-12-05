@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GIU1C05",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            26,
+            4
+        ],
+        "bottom-right": [
+            26,
+            16
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003741/lr-003.png",
+    "imageHeight": 19,
+    "imageWidth": 29
+}

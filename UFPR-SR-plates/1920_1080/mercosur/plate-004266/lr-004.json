@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SER7G95",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            45,
+            2
+        ],
+        "bottom-right": [
+            44,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004266/lr-004.png",
+    "imageHeight": 21,
+    "imageWidth": 48
+}

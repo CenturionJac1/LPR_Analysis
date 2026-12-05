@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "CUK0340",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            30,
+            2
+        ],
+        "bottom-right": [
+            30,
+            13
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000167/lr-005.png",
+    "imageHeight": 17,
+    "imageWidth": 33
+}

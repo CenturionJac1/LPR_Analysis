@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BEV2882",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            76,
+            4
+        ],
+        "bottom-right": [
+            75,
+            30
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001376/hr-005.png",
+    "imageHeight": 33,
+    "imageWidth": 79
+}

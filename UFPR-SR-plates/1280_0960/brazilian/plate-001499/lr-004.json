@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AZJ1049",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            43,
+            4
+        ],
+        "bottom-right": [
+            43,
+            19
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001499/lr-004.png",
+    "imageHeight": 22,
+    "imageWidth": 46
+}

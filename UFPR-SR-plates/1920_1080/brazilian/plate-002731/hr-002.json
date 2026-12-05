@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "CYT2868",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            81,
+            3
+        ],
+        "bottom-right": [
+            81,
+            29
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002731/hr-002.png",
+    "imageHeight": 34,
+    "imageWidth": 84
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MIJ4439",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            86,
+            4
+        ],
+        "bottom-right": [
+            86,
+            33
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000688/hr-005.png",
+    "imageHeight": 36,
+    "imageWidth": 89
+}

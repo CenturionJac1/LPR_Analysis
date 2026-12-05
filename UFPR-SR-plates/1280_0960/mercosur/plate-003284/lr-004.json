@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEG0C64",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            26,
+            4
+        ],
+        "bottom-right": [
+            24,
+            15
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003284/lr-004.png",
+    "imageHeight": 18,
+    "imageWidth": 29
+}

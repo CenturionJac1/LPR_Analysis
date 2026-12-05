@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BEY8J44",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            43,
+            3
+        ],
+        "bottom-right": [
+            43,
+            17
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002510/lr-004.png",
+    "imageHeight": 20,
+    "imageWidth": 46
+}

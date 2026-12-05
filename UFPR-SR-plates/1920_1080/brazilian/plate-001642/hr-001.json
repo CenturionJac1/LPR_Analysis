@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AEZ2400",
+    "plate_corners": {
+        "top-left": [
+            6,
+            2
+        ],
+        "top-right": [
+            117,
+            8
+        ],
+        "bottom-right": [
+            113,
+            46
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001642/hr-001.png",
+    "imageHeight": 49,
+    "imageWidth": 120
+}

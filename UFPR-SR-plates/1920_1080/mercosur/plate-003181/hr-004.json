@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PVF8C20",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            80,
+            2
+        ],
+        "bottom-right": [
+            81,
+            27
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003181/hr-004.png",
+    "imageHeight": 32,
+    "imageWidth": 84
+}

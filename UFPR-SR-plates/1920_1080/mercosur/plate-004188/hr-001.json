@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDZ2J03",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            85,
+            2
+        ],
+        "bottom-right": [
+            85,
+            29
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004188/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 88
+}

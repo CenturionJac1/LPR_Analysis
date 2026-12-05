@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ELI0472",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            53,
+            2
+        ],
+        "bottom-right": [
+            54,
+            22
+        ],
+        "bottom-left": [
+            4,
+            23
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000412/hr-005.png",
+    "imageHeight": 26,
+    "imageWidth": 57
+}

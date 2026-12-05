@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EEN9A70",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            97,
+            5
+        ],
+        "bottom-right": [
+            96,
+            36
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003304/hr-004.png",
+    "imageHeight": 39,
+    "imageWidth": 100
+}

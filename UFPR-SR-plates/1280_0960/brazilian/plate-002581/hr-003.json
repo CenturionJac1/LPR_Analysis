@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AVR2316",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            54,
+            6
+        ],
+        "bottom-right": [
+            54,
+            30
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002581/hr-003.png",
+    "imageHeight": 33,
+    "imageWidth": 57
+}

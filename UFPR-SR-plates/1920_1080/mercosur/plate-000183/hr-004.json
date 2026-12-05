@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RLA6I73",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            88,
+            6
+        ],
+        "bottom-right": [
+            87,
+            35
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000183/hr-004.png",
+    "imageHeight": 38,
+    "imageWidth": 91
+}

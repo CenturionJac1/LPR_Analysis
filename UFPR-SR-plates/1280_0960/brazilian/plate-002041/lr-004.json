@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BCM2181",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            37,
+            5
+        ],
+        "bottom-right": [
+            38,
+            23
+        ],
+        "bottom-left": [
+            3,
+            20
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002041/lr-004.png",
+    "imageHeight": 26,
+    "imageWidth": 41
+}

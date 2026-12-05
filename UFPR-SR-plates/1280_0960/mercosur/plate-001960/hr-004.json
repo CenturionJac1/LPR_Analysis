@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RRV8A68",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            53,
+            2
+        ],
+        "bottom-right": [
+            54,
+            22
+        ],
+        "bottom-left": [
+            4,
+            23
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001960/hr-004.png",
+    "imageHeight": 26,
+    "imageWidth": 57
+}

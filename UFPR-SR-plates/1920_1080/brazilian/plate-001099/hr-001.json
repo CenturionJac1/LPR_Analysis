@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OUX7801",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            115,
+            5
+        ],
+        "bottom-right": [
+            115,
+            45
+        ],
+        "bottom-left": [
+            2,
+            42
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001099/hr-001.png",
+    "imageHeight": 48,
+    "imageWidth": 118
+}

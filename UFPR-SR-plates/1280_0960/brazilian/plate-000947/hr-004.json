@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AUM9435",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            61,
+            2
+        ],
+        "bottom-right": [
+            62,
+            26
+        ],
+        "bottom-left": [
+            3,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000947/hr-004.png",
+    "imageHeight": 29,
+    "imageWidth": 65
+}

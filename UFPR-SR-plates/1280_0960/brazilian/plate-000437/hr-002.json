@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "RAB7917",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            57,
+            4
+        ],
+        "bottom-right": [
+            58,
+            32
+        ],
+        "bottom-left": [
+            3,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000437/hr-002.png",
+    "imageHeight": 35,
+    "imageWidth": 61
+}

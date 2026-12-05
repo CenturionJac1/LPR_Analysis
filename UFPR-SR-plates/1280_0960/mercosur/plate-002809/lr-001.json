@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GDP7E63",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            38,
+            2
+        ],
+        "bottom-right": [
+            38,
+            17
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002809/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 41
+}

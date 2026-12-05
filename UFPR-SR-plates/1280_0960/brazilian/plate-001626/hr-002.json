@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MLV2034",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            76,
+            6
+        ],
+        "bottom-right": [
+            74,
+            33
+        ],
+        "bottom-left": [
+            2,
+            29
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001626/hr-002.png",
+    "imageHeight": 36,
+    "imageWidth": 79
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "LPS2182",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            68,
+            3
+        ],
+        "bottom-right": [
+            68,
+            33
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000282/hr-001.png",
+    "imageHeight": 36,
+    "imageWidth": 71
+}

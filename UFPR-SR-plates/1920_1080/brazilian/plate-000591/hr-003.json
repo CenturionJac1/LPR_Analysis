@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OVE1889",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            90,
+            5
+        ],
+        "bottom-right": [
+            88,
+            33
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000591/hr-003.png",
+    "imageHeight": 36,
+    "imageWidth": 93
+}

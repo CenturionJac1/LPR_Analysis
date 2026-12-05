@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QQK6C35",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            31,
+            2
+        ],
+        "bottom-right": [
+            30,
+            17
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001233/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 34
+}

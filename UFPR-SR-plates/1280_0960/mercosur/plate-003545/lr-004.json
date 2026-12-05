@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AWK4I16",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            26,
+            2
+        ],
+        "bottom-right": [
+            26,
+            11
+        ],
+        "bottom-left": [
+            2,
+            11
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003545/lr-004.png",
+    "imageHeight": 14,
+    "imageWidth": 29
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AVN6G72",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            51,
+            4
+        ],
+        "bottom-right": [
+            51,
+            23
+        ],
+        "bottom-left": [
+            2,
+            21
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001138/lr-004.png",
+    "imageHeight": 26,
+    "imageWidth": 54
+}

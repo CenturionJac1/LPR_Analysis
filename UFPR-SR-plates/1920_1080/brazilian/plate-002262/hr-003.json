@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "COC7796",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            105,
+            8
+        ],
+        "bottom-right": [
+            104,
+            41
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002262/hr-003.png",
+    "imageHeight": 44,
+    "imageWidth": 108
+}

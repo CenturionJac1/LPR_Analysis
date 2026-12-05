@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZX6I14",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            101,
+            7
+        ],
+        "bottom-right": [
+            99,
+            37
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003087/hr-003.png",
+    "imageHeight": 40,
+    "imageWidth": 104
+}

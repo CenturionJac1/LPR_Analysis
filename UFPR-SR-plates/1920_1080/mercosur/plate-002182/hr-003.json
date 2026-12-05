@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RUX5D66",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            82,
+            2
+        ],
+        "bottom-right": [
+            82,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002182/hr-003.png",
+    "imageHeight": 29,
+    "imageWidth": 85
+}

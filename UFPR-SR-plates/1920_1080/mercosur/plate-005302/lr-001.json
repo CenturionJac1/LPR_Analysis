@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "IUZ6G78",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            41,
+            2
+        ],
+        "bottom-right": [
+            40,
+            16
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005302/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 44
+}

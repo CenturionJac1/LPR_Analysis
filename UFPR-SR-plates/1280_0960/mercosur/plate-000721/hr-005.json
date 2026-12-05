@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "STI5E50",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            52,
+            2
+        ],
+        "bottom-right": [
+            53,
+            21
+        ],
+        "bottom-left": [
+            3,
+            21
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000721/hr-005.png",
+    "imageHeight": 24,
+    "imageWidth": 56
+}

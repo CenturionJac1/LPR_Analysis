@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "GDI0791",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            79,
+            3
+        ],
+        "bottom-right": [
+            79,
+            26
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000301/hr-004.png",
+    "imageHeight": 29,
+    "imageWidth": 82
+}

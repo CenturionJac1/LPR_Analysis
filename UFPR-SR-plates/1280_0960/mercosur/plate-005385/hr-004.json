@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AZH1B40",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            62,
+            4
+        ],
+        "bottom-right": [
+            60,
+            27
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005385/hr-004.png",
+    "imageHeight": 30,
+    "imageWidth": 65
+}

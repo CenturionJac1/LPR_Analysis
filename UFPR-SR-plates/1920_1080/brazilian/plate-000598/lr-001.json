@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MKE6857",
+    "plate_corners": {
+        "top-left": [
+            5,
+            3
+        ],
+        "top-right": [
+            53,
+            2
+        ],
+        "bottom-right": [
+            51,
+            20
+        ],
+        "bottom-left": [
+            2,
+            20
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000598/lr-001.png",
+    "imageHeight": 23,
+    "imageWidth": 56
+}

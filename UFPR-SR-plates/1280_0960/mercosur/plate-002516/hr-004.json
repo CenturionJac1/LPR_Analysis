@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "OYZ7G15",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            64,
+            2
+        ],
+        "bottom-right": [
+            64,
+            26
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002516/hr-004.png",
+    "imageHeight": 30,
+    "imageWidth": 67
+}

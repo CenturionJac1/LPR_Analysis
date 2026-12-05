@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RMT3C68",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            96,
+            2
+        ],
+        "bottom-right": [
+            97,
+            31
+        ],
+        "bottom-left": [
+            3,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002597/hr-005.png",
+    "imageHeight": 35,
+    "imageWidth": 100
+}

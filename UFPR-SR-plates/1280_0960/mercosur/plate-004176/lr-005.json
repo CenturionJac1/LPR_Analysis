@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "IAJ4I57",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            39,
+            3
+        ],
+        "bottom-right": [
+            40,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004176/lr-005.png",
+    "imageHeight": 21,
+    "imageWidth": 43
+}

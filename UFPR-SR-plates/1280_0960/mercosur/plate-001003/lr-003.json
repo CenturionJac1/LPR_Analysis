@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "IAJ5G79",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            27,
+            2
+        ],
+        "bottom-right": [
+            27,
+            13
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001003/lr-003.png",
+    "imageHeight": 17,
+    "imageWidth": 30
+}

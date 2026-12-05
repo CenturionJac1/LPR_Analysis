@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AZA3211",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            116,
+            9
+        ],
+        "bottom-right": [
+            114,
+            47
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001249/hr-001.png",
+    "imageHeight": 50,
+    "imageWidth": 119
+}

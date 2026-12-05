@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFI3A56",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            29,
+            3
+        ],
+        "bottom-right": [
+            27,
+            16
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005518/lr-005.png",
+    "imageHeight": 19,
+    "imageWidth": 32
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "LOK7621",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            114,
+            3
+        ],
+        "bottom-right": [
+            113,
+            43
+        ],
+        "bottom-left": [
+            2,
+            42
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002593/hr-001.png",
+    "imageHeight": 46,
+    "imageWidth": 117
+}

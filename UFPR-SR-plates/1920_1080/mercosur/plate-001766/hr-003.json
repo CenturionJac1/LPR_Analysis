@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QIC1A67",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            99,
+            5
+        ],
+        "bottom-right": [
+            96,
+            36
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001766/hr-003.png",
+    "imageHeight": 39,
+    "imageWidth": 102
+}

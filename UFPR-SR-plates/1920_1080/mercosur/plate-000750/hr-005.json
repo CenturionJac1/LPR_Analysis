@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "CBT9G71",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            97,
+            3
+        ],
+        "bottom-right": [
+            95,
+            34
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000750/hr-005.png",
+    "imageHeight": 37,
+    "imageWidth": 100
+}

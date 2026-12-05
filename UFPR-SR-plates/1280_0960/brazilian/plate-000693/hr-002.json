@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AZR7830",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            60,
+            2
+        ],
+        "bottom-right": [
+            59,
+            28
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000693/hr-002.png",
+    "imageHeight": 31,
+    "imageWidth": 63
+}

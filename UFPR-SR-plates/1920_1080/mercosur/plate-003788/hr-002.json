@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QPW2D48",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            83,
+            2
+        ],
+        "bottom-right": [
+            85,
+            30
+        ],
+        "bottom-left": [
+            3,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003788/hr-002.png",
+    "imageHeight": 33,
+    "imageWidth": 88
+}

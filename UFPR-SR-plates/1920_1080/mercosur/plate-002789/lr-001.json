@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "ETA7H91",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            42,
+            2
+        ],
+        "bottom-right": [
+            42,
+            17
+        ],
+        "bottom-left": [
+            2,
+            17
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002789/lr-001.png",
+    "imageHeight": 20,
+    "imageWidth": 45
+}

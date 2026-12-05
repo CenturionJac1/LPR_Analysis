@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "QKB1309",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            68,
+            3
+        ],
+        "bottom-right": [
+            69,
+            39
+        ],
+        "bottom-left": [
+            3,
+            37
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002145/hr-001.png",
+    "imageHeight": 42,
+    "imageWidth": 72
+}

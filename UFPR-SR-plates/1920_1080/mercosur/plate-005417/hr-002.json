@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDR8C59",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            86,
+            3
+        ],
+        "bottom-right": [
+            85,
+            33
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005417/hr-002.png",
+    "imageHeight": 36,
+    "imageWidth": 89
+}

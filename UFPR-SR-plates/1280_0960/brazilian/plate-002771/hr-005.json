@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "RAD1857",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            68,
+            7
+        ],
+        "bottom-right": [
+            66,
+            31
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002771/hr-005.png",
+    "imageHeight": 34,
+    "imageWidth": 71
+}

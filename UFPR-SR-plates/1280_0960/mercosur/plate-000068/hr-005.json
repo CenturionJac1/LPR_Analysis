@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "KVY2B66",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            62,
+            2
+        ],
+        "bottom-right": [
+            60,
+            27
+        ],
+        "bottom-left": [
+            2,
+            27
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000068/hr-005.png",
+    "imageHeight": 30,
+    "imageWidth": 65
+}

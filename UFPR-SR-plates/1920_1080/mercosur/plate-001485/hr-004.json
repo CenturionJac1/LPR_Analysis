@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "HLW5H48",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            88,
+            5
+        ],
+        "bottom-right": [
+            87,
+            33
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001485/hr-004.png",
+    "imageHeight": 36,
+    "imageWidth": 91
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAT4B48",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            76,
+            2
+        ],
+        "bottom-right": [
+            76,
+            28
+        ],
+        "bottom-left": [
+            3,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000627/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 79
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ASL0748",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            79,
+            3
+        ],
+        "bottom-right": [
+            79,
+            29
+        ],
+        "bottom-left": [
+            3,
+            28
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002254/hr-004.png",
+    "imageHeight": 32,
+    "imageWidth": 82
+}

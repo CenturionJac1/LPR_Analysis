@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RYB5A53",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            31,
+            5
+        ],
+        "bottom-right": [
+            31,
+            19
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003656/lr-001.png",
+    "imageHeight": 22,
+    "imageWidth": 34
+}

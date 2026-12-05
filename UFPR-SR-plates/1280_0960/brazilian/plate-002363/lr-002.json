@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FBA3949",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            39,
+            2
+        ],
+        "bottom-right": [
+            39,
+            18
+        ],
+        "bottom-left": [
+            2,
+            20
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002363/lr-002.png",
+    "imageHeight": 23,
+    "imageWidth": 42
+}

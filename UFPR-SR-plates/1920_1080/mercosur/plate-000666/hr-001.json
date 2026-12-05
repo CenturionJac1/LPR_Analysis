@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BDX7A21",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            84,
+            2
+        ],
+        "bottom-right": [
+            83,
+            29
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000666/hr-001.png",
+    "imageHeight": 33,
+    "imageWidth": 87
+}

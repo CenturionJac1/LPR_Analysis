@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "NXP0C79",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            61,
+            2
+        ],
+        "bottom-right": [
+            60,
+            26
+        ],
+        "bottom-left": [
+            2,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001261/hr-004.png",
+    "imageHeight": 31,
+    "imageWidth": 64
+}

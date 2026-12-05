@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FAZ9F20",
+    "plate_corners": {
+        "top-left": [
+            5,
+            2
+        ],
+        "top-right": [
+            65,
+            5
+        ],
+        "bottom-right": [
+            62,
+            34
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005089/hr-005.png",
+    "imageHeight": 37,
+    "imageWidth": 68
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "APU2B24",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            25,
+            2
+        ],
+        "bottom-right": [
+            25,
+            14
+        ],
+        "bottom-left": [
+            2,
+            13
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002310/lr-001.png",
+    "imageHeight": 17,
+    "imageWidth": 28
+}

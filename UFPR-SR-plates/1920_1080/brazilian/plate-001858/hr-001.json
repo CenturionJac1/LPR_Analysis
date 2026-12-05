@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWO5770",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            86,
+            2
+        ],
+        "bottom-right": [
+            88,
+            29
+        ],
+        "bottom-left": [
+            4,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001858/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 91
+}

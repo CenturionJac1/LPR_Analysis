@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EUA8E74",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            34,
+            2
+        ],
+        "bottom-right": [
+            35,
+            14
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004416/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 38
+}

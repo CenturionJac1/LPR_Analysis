@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "RAH5204",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            40,
+            2
+        ],
+        "bottom-right": [
+            40,
+            14
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001898/lr-001.png",
+    "imageHeight": 17,
+    "imageWidth": 43
+}

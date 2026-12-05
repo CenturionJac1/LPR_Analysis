@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "RIB9356",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            60,
+            3
+        ],
+        "bottom-right": [
+            60,
+            26
+        ],
+        "bottom-left": [
+            3,
+            26
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001265/hr-003.png",
+    "imageHeight": 29,
+    "imageWidth": 63
+}

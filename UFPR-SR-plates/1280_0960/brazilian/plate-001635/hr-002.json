@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "POC2067",
+    "plate_corners": {
+        "top-left": [
+            6,
+            2
+        ],
+        "top-right": [
+            73,
+            6
+        ],
+        "bottom-right": [
+            70,
+            35
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001635/hr-002.png",
+    "imageHeight": 38,
+    "imageWidth": 76
+}

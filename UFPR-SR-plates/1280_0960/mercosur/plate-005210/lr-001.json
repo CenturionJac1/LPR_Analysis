@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCW7I22",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            39,
+            4
+        ],
+        "bottom-right": [
+            37,
+            15
+        ],
+        "bottom-left": [
+            2,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005210/lr-001.png",
+    "imageHeight": 18,
+    "imageWidth": 42
+}

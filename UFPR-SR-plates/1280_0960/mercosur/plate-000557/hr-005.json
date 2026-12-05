@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QNP7C61",
+    "plate_corners": {
+        "top-left": [
+            2,
+            7
+        ],
+        "top-right": [
+            48,
+            2
+        ],
+        "bottom-right": [
+            51,
+            24
+        ],
+        "bottom-left": [
+            4,
+            28
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000557/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 54
+}

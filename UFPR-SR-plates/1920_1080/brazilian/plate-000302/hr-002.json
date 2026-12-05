@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AIF5777",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            113,
+            8
+        ],
+        "bottom-right": [
+            113,
+            48
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000302/hr-002.png",
+    "imageHeight": 51,
+    "imageWidth": 116
+}

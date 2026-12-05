@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MHT7975",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            34,
+            2
+        ],
+        "bottom-right": [
+            33,
+            18
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000315/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 37
+}

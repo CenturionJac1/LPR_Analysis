@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FAE5018",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            59,
+            2
+        ],
+        "bottom-right": [
+            60,
+            30
+        ],
+        "bottom-left": [
+            3,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000091/hr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 63
+}

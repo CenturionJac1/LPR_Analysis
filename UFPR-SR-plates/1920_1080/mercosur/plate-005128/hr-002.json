@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BAS1B48",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            115,
+            8
+        ],
+        "bottom-right": [
+            115,
+            42
+        ],
+        "bottom-left": [
+            2,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005128/hr-002.png",
+    "imageHeight": 45,
+    "imageWidth": 118
+}

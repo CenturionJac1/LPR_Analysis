@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SDU3C79",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            111,
+            2
+        ],
+        "bottom-right": [
+            112,
+            38
+        ],
+        "bottom-left": [
+            3,
+            39
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002123/hr-002.png",
+    "imageHeight": 42,
+    "imageWidth": 115
+}

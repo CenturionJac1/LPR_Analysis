@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FXG4A07",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            97,
+            2
+        ],
+        "bottom-right": [
+            98,
+            34
+        ],
+        "bottom-left": [
+            3,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004832/hr-002.png",
+    "imageHeight": 38,
+    "imageWidth": 101
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RHZ1E72",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            82,
+            2
+        ],
+        "bottom-right": [
+            81,
+            26
+        ],
+        "bottom-left": [
+            2,
+            26
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005230/hr-004.png",
+    "imageHeight": 29,
+    "imageWidth": 85
+}

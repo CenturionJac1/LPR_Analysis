@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AUX0D77",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            37,
+            2
+        ],
+        "bottom-right": [
+            36,
+            18
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004797/lr-002.png",
+    "imageHeight": 22,
+    "imageWidth": 40
+}

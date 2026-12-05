@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ATM2303",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            27,
+            3
+        ],
+        "bottom-right": [
+            27,
+            15
+        ],
+        "bottom-left": [
+            3,
+            14
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-001655/lr-002.png",
+    "imageHeight": 18,
+    "imageWidth": 30
+}

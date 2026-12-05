@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RUI9B65",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            109,
+            5
+        ],
+        "bottom-right": [
+            108,
+            39
+        ],
+        "bottom-left": [
+            3,
+            37
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-002603/hr-001.png",
+    "imageHeight": 42,
+    "imageWidth": 112
+}

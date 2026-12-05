@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EWF2H64",
+    "plate_corners": {
+        "top-left": [
+            4,
+            4
+        ],
+        "top-right": [
+            64,
+            2
+        ],
+        "bottom-right": [
+            61,
+            29
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000763/hr-003.png",
+    "imageHeight": 35,
+    "imageWidth": 67
+}

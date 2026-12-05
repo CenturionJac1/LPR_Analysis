@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AXP4138",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            64,
+            2
+        ],
+        "bottom-right": [
+            65,
+            30
+        ],
+        "bottom-left": [
+            3,
+            32
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000474/hr-001.png",
+    "imageHeight": 35,
+    "imageWidth": 68
+}

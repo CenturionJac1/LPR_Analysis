@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEW6A79",
+    "plate_corners": {
+        "top-left": [
+            2,
+            6
+        ],
+        "top-right": [
+            85,
+            2
+        ],
+        "bottom-right": [
+            86,
+            29
+        ],
+        "bottom-left": [
+            3,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-005013/hr-002.png",
+    "imageHeight": 36,
+    "imageWidth": 89
+}

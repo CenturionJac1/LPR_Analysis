@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AUZ4301",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            101,
+            7
+        ],
+        "bottom-right": [
+            98,
+            41
+        ],
+        "bottom-left": [
+            2,
+            35
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002069/hr-003.png",
+    "imageHeight": 44,
+    "imageWidth": 104
+}

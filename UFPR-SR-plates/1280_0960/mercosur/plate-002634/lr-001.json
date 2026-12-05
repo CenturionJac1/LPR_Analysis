@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "BCN6G56",
+    "plate_corners": {
+        "top-left": [
+            2,
+            7
+        ],
+        "top-right": [
+            25,
+            2
+        ],
+        "bottom-right": [
+            28,
+            17
+        ],
+        "bottom-left": [
+            4,
+            21
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-002634/lr-001.png",
+    "imageHeight": 24,
+    "imageWidth": 31
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AKF5D00",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            63,
+            2
+        ],
+        "bottom-right": [
+            64,
+            28
+        ],
+        "bottom-left": [
+            3,
+            30
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-000974/hr-004.png",
+    "imageHeight": 33,
+    "imageWidth": 67
+}

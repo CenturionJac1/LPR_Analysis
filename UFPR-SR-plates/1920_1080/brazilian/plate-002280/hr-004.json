@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "GDX8086",
+    "plate_corners": {
+        "top-left": [
+            3,
+            6
+        ],
+        "top-right": [
+            91,
+            2
+        ],
+        "bottom-right": [
+            90,
+            30
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002280/hr-004.png",
+    "imageHeight": 37,
+    "imageWidth": 94
+}

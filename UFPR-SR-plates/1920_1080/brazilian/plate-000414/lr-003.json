@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "NXZ5182",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            47,
+            3
+        ],
+        "bottom-right": [
+            45,
+            19
+        ],
+        "bottom-left": [
+            2,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000414/lr-003.png",
+    "imageHeight": 22,
+    "imageWidth": 50
+}

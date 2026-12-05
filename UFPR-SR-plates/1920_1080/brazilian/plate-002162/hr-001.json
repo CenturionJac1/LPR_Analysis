@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "DVM4506",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            101,
+            2
+        ],
+        "bottom-right": [
+            101,
+            36
+        ],
+        "bottom-left": [
+            2,
+            36
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002162/hr-001.png",
+    "imageHeight": 39,
+    "imageWidth": 104
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PZN3D02",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            26,
+            2
+        ],
+        "bottom-right": [
+            27,
+            14
+        ],
+        "bottom-left": [
+            3,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001088/lr-001.png",
+    "imageHeight": 19,
+    "imageWidth": 30
+}

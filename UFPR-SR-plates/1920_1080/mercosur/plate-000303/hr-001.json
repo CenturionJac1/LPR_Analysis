@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GIA2J79",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            86,
+            2
+        ],
+        "bottom-right": [
+            86,
+            31
+        ],
+        "bottom-left": [
+            2,
+            31
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000303/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 89
+}

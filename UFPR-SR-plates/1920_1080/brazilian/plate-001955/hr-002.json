@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "LMO3431",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            94,
+            6
+        ],
+        "bottom-right": [
+            95,
+            37
+        ],
+        "bottom-left": [
+            3,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001955/hr-002.png",
+    "imageHeight": 40,
+    "imageWidth": 98
+}

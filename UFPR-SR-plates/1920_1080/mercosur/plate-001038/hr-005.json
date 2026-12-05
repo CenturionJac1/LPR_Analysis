@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "OKF2F48",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            77,
+            2
+        ],
+        "bottom-right": [
+            79,
+            28
+        ],
+        "bottom-left": [
+            4,
+            29
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001038/hr-005.png",
+    "imageHeight": 32,
+    "imageWidth": 82
+}

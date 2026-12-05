@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "ANC2453",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            38,
+            5
+        ],
+        "bottom-right": [
+            37,
+            22
+        ],
+        "bottom-left": [
+            2,
+            19
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-002512/lr-004.png",
+    "imageHeight": 25,
+    "imageWidth": 41
+}

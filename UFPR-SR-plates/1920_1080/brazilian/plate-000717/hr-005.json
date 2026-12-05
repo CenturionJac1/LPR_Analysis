@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MME7828",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            83,
+            7
+        ],
+        "bottom-right": [
+            80,
+            35
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000717/hr-005.png",
+    "imageHeight": 38,
+    "imageWidth": 86
+}

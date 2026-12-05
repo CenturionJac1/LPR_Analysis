@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "FPJ5577",
+    "plate_corners": {
+        "top-left": [
+            3,
+            2
+        ],
+        "top-right": [
+            115,
+            2
+        ],
+        "bottom-right": [
+            114,
+            41
+        ],
+        "bottom-left": [
+            2,
+            41
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-002273/hr-001.png",
+    "imageHeight": 44,
+    "imageWidth": 118
+}

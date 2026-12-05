@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "GCO8C17",
+    "plate_corners": {
+        "top-left": [
+            3,
+            4
+        ],
+        "top-right": [
+            29,
+            2
+        ],
+        "bottom-right": [
+            28,
+            14
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-001565/lr-003.png",
+    "imageHeight": 19,
+    "imageWidth": 32
+}

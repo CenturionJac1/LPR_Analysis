@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "STB4G84",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            74,
+            6
+        ],
+        "bottom-right": [
+            73,
+            36
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004962/hr-002.png",
+    "imageHeight": 39,
+    "imageWidth": 77
+}

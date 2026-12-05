@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "EWP2G81",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            73,
+            8
+        ],
+        "bottom-right": [
+            71,
+            40
+        ],
+        "bottom-left": [
+            2,
+            33
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-003602/hr-003.png",
+    "imageHeight": 43,
+    "imageWidth": 76
+}

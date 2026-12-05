@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "FPH2G58",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            23,
+            5
+        ],
+        "bottom-right": [
+            21,
+            18
+        ],
+        "bottom-left": [
+            2,
+            15
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-005142/lr-002.png",
+    "imageHeight": 21,
+    "imageWidth": 26
+}

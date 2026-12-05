@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "AXO1C01",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            78,
+            2
+        ],
+        "bottom-right": [
+            79,
+            26
+        ],
+        "bottom-left": [
+            3,
+            27
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001828/hr-005.png",
+    "imageHeight": 30,
+    "imageWidth": 82
+}

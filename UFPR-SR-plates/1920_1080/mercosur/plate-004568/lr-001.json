@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SEF5A45",
+    "plate_corners": {
+        "top-left": [
+            2,
+            4
+        ],
+        "top-right": [
+            43,
+            2
+        ],
+        "bottom-right": [
+            44,
+            17
+        ],
+        "bottom-left": [
+            3,
+            18
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004568/lr-001.png",
+    "imageHeight": 21,
+    "imageWidth": 47
+}

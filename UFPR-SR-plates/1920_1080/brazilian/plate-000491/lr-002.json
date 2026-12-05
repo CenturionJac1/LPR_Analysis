@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "OME1889",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            39,
+            2
+        ],
+        "bottom-right": [
+            40,
+            14
+        ],
+        "bottom-left": [
+            3,
+            14
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000491/lr-002.png",
+    "imageHeight": 17,
+    "imageWidth": 43
+}

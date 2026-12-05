@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "PAL9B30",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            55,
+            5
+        ],
+        "bottom-right": [
+            55,
+            28
+        ],
+        "bottom-left": [
+            2,
+            25
+        ]
+    },
+    "imagePath": "1280_0960/mercosur/plate-004490/hr-005.png",
+    "imageHeight": 31,
+    "imageWidth": 58
+}

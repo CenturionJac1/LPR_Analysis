@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "MEW1600",
+    "plate_corners": {
+        "top-left": [
+            4,
+            2
+        ],
+        "top-right": [
+            88,
+            7
+        ],
+        "bottom-right": [
+            86,
+            37
+        ],
+        "bottom-left": [
+            2,
+            32
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-001419/hr-005.png",
+    "imageHeight": 40,
+    "imageWidth": 91
+}

@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "BCD9526",
+    "plate_corners": {
+        "top-left": [
+            2,
+            5
+        ],
+        "top-right": [
+            68,
+            2
+        ],
+        "bottom-right": [
+            69,
+            33
+        ],
+        "bottom-left": [
+            4,
+            36
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000297/hr-003.png",
+    "imageHeight": 39,
+    "imageWidth": 72
+}

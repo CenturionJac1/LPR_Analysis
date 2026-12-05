@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "EVB1433",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            97,
+            2
+        ],
+        "bottom-right": [
+            99,
+            33
+        ],
+        "bottom-left": [
+            4,
+            33
+        ]
+    },
+    "imagePath": "1920_1080/brazilian/plate-000299/hr-002.png",
+    "imageHeight": 36,
+    "imageWidth": 102
+}

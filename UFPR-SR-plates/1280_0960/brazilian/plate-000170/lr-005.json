@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Brazilian",
+    "plate": "AWH5942",
+    "plate_corners": {
+        "top-left": [
+            10.0906982421875,
+            10.953285217285156
+        ],
+        "top-right": [
+            38.71978759765625,
+            10.620376586914062
+        ],
+        "bottom-right": [
+            39.30914306640625,
+            24.156951904296875
+        ],
+        "bottom-left": [
+            10.6800537109375,
+            24.48986053466797
+        ]
+    },
+    "imagePath": "1280_0960/brazilian/plate-000170/lr-005.png",
+    "imageHeight": 35,
+    "imageWidth": 50
+}

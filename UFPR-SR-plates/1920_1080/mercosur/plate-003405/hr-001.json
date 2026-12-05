@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "RFS4F18",
+    "plate_corners": {
+        "top-left": [
+            2,
+            3
+        ],
+        "top-right": [
+            92,
+            2
+        ],
+        "bottom-right": [
+            92,
+            31
+        ],
+        "bottom-left": [
+            2,
+            30
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-003405/hr-001.png",
+    "imageHeight": 34,
+    "imageWidth": 95
+}

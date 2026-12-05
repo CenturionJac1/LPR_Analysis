@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "CXV9D62",
+    "plate_corners": {
+        "top-left": [
+            2,
+            2
+        ],
+        "top-right": [
+            103,
+            8
+        ],
+        "bottom-right": [
+            103,
+            41
+        ],
+        "bottom-left": [
+            3,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-000373/hr-005.png",
+    "imageHeight": 44,
+    "imageWidth": 106
+}

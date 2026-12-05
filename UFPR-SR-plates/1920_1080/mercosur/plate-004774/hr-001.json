@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "SFF5H72",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            93,
+            2
+        ],
+        "bottom-right": [
+            91,
+            33
+        ],
+        "bottom-left": [
+            2,
+            34
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-004774/hr-001.png",
+    "imageHeight": 37,
+    "imageWidth": 96
+}

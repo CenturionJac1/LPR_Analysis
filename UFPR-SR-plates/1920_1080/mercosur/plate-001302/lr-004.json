@@ -1,0 +1,25 @@
+{
+    "plate_layout": "Mercosur",
+    "plate": "QNC3C47",
+    "plate_corners": {
+        "top-left": [
+            3,
+            3
+        ],
+        "top-right": [
+            42,
+            2
+        ],
+        "bottom-right": [
+            41,
+            15
+        ],
+        "bottom-left": [
+            2,
+            16
+        ]
+    },
+    "imagePath": "1920_1080/mercosur/plate-001302/lr-004.png",
+    "imageHeight": 19,
+    "imageWidth": 45
+}
