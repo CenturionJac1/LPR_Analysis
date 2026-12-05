@@ -1,0 +1,2 @@
+# CPU inference and median-frame fusion
+fast-plate-ocr[onnx]==1.1.0
