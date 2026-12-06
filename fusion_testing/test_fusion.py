@@ -20,7 +20,7 @@ FUSION_TESTING_DIR = Path(__file__).resolve().parent
 REPO_ROOT = FUSION_TESTING_DIR.parent
 sys.path.insert(0, str(REPO_ROOT))
 
-from blur import blur_frames
+from blur import DEFAULT_KERNEL_SIZE, DEFAULT_SIGMA, blur_frames
 from fusion import align_frames, fuse_frames
 
 
@@ -96,8 +96,8 @@ def main() -> None:
         default=(2, 4), metavar=("FIRST", "SECOND"),
         help="First frame is blurred in the 1-frame preview; both are blurred in the 2-frame preview",
     )
-    parser.add_argument("--kernel-size", type=int, default=5)
-    parser.add_argument("--sigma", type=float, default=1.5)
+    parser.add_argument("--kernel-size", type=int, default=DEFAULT_KERNEL_SIZE)
+    parser.add_argument("--sigma", type=float, default=DEFAULT_SIGMA)
     parser.add_argument("--scale", type=int, default=3, help="Comparison PNG enlargement factor")
     parser.add_argument("--output-dir", type=Path, default=FUSION_TESTING_DIR)
     args = parser.parse_args()

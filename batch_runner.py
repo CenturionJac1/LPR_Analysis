@@ -1,4 +1,4 @@
-"""Run reproducible track-level blur experiments on UFPR-SR-Plates.
+"""Compare per-frame voting and image fusion under 0, 1, and 2 blurred frames.
 
 By default, sample 20 validation tracks from each camera-resolution/plate-layout
 group (80 tracks), using the five HR crops per track. Testing defaults to 100
@@ -27,7 +27,7 @@ from typing import Any, Callable
 
 import cv2
 
-from blur import blur_frames
+from blur import DEFAULT_KERNEL_SIZE, DEFAULT_SIGMA, blur_frames
 from fusion import align_frames, fuse_frames
 
 
@@ -35,14 +35,14 @@ REPO_ROOT = Path(__file__).resolve().parent
 DATASET_ROOT = REPO_ROOT / "UFPR-SR-plates"
 SPLIT_FILE = DATASET_ROOT / "split.txt"
 MODEL_NAME = "cct-s-v2-global-model"
-METHODS = ("best_frame", "majority_vote", "pre_recognition_fusion")
+METHODS = ("majority_vote", "pre_recognition_fusion")
 
 RESULT_FIELDS = (
     "run_id", "random_seed", "split", "track", "camera_resolution", "plate_layout", "frame_type",
     "ground_truth", "blur_count", "blurred_frames", "blur_kernel", "blur_sigma",
     "ocr_model", "method", "prediction_raw", "prediction_normalized",
-    "mean_character_confidence", "character_confidences", "selected_frame",
-    "vote_support", "exact_match", "abstained", "clean_prediction",
+    "mean_character_confidence", "character_confidences", "vote_support",
+    "exact_match", "abstained", "clean_prediction",
     "clean_exact_match", "attack_success",
 )
 FRAME_FIELDS = (
@@ -53,9 +53,9 @@ FRAME_FIELDS = (
     "character_confidences",
 )
 SUMMARY_FIELDS = (
-    "run_id", "random_seed", "scope", "split", "frame_type", "camera_resolution", "plate_layout",
-    "blur_kernel", "blur_sigma", "ocr_model", "method", "blur_count",
-    "selected_tracks", "failed_tracks", "evaluated_tracks",
+    "run_id", "random_seed", "split", "frame_type", "blur_kernel", "blur_sigma",
+    "ocr_model", "method", "blur_count", "selected_tracks", "failed_tracks",
+    "evaluated_tracks", "confidence_scored_tracks", "average_mean_character_confidence",
     "exact_matches", "exact_match_rate", "abstentions", "abstention_rate",
     "clean_correct_tracks", "attack_successes", "attack_success_rate",
 )
@@ -88,7 +88,6 @@ class Prediction:
 @dataclass(frozen=True)
 class MethodOutput:
     prediction: Prediction
-    selected_frame: int | None = None
     vote_support: int | None = None
     mean_score_override: float | None = None
 
@@ -225,8 +224,7 @@ def from_ocr(raw_prediction: Any) -> Prediction:
 def method_outputs(
     frame_predictions: list[Prediction], fused_prediction: Prediction
 ) -> dict[str, MethodOutput]:
-    """Select the best frame, require 3-of-5 agreement, and use fused OCR."""
-    best_index = max(range(5), key=lambda index: frame_predictions[index].mean_score)
+    """Require 3-of-5 agreement for voting, and use the fused-image OCR."""
     counts = Counter(pred.normalized for pred in frame_predictions if pred.normalized)
     winner, support = counts.most_common(1)[0] if counts else ("", 0)
     if support >= 3:
@@ -239,7 +237,6 @@ def method_outputs(
     else:
         vote = MethodOutput(Prediction("", "", ()), vote_support=support)
     return {
-        "best_frame": MethodOutput(frame_predictions[best_index], selected_frame=best_index + 1),
         "majority_vote": vote,
         "pre_recognition_fusion": MethodOutput(fused_prediction),
     }
@@ -362,7 +359,6 @@ def process_track(
                 "prediction_normalized": prediction,
                 "mean_character_confidence": round(output.mean_score, 6) if prediction else "",
                 "character_confidences": _score_text(output.prediction.character_scores),
-                "selected_frame": output.selected_frame or "",
                 "vote_support": output.vote_support if output.vote_support is not None else "",
                 "exact_match": exact_match, "abstained": abstained,
                 "clean_prediction": clean_prediction,
@@ -376,66 +372,54 @@ def summarize(
     failed_tracks: list[Track], *, run_id: str, split: str, frame_type: str,
     seed: int, kernel_size: int, sigma: float,
 ) -> list[dict[str, object]]:
-    """Summarize independent tracks overall and within each dataset stratum."""
-    groups: dict[tuple[str, str, str, str, int], list[dict[str, object]]] = defaultdict(list)
+    """Return the six overall method-by-blur rows used in the results table."""
+    groups: dict[tuple[str, int], list[dict[str, object]]] = defaultdict(list)
     for row in result_rows:
-        for scope, resolution, layout in (
-            ("overall", "all", "all"),
-            ("stratum", str(row["camera_resolution"]), str(row["plate_layout"])),
-        ):
-            groups[(scope, resolution, layout, str(row["method"]), int(row["blur_count"]))].append(row)
+        groups[(str(row["method"]), int(row["blur_count"]))].append(row)
 
-    scopes = [("overall", "all", "all")]
-    scopes.extend(sorted({
-        ("stratum", track.camera_resolution, track.plate_layout)
-        for track in selected_tracks
-    }))
     summary = []
-    for scope, resolution, layout in scopes:
-        selected_count = sum(
-            scope == "overall" or
-            (track.camera_resolution == resolution and track.plate_layout == layout)
-            for track in selected_tracks
-        )
-        failed_count = sum(
-            scope == "overall" or
-            (track.camera_resolution == resolution and track.plate_layout == layout)
-            for track in failed_tracks
-        )
-        for method in METHODS:
-            for blur_count in (0, 1, 2):
-                members = groups[(scope, resolution, layout, method, blur_count)]
-                evaluated = len(members)
-                correct = sum(int(row["exact_match"]) for row in members)
-                abstentions = sum(int(row["abstained"]) for row in members)
-                clean_correct = sum(int(row["clean_exact_match"]) for row in members)
-                successes = sum(row["attack_success"] == 1 for row in members)
-                summary.append({
-                    "run_id": run_id, "random_seed": seed,
-                    "scope": scope, "split": split,
-                    "frame_type": frame_type, "camera_resolution": resolution,
-                    "plate_layout": layout, "blur_kernel": kernel_size,
-                    "blur_sigma": sigma, "ocr_model": MODEL_NAME,
-                    "method": method, "blur_count": blur_count,
-                    "selected_tracks": selected_count, "failed_tracks": failed_count,
-                    "evaluated_tracks": evaluated, "exact_matches": correct,
-                    "exact_match_rate": round(correct / evaluated, 6) if evaluated else "",
-                    "abstentions": abstentions,
-                    "abstention_rate": round(abstentions / evaluated, 6) if evaluated else "",
-                    "clean_correct_tracks": clean_correct,
-                    "attack_successes": successes if blur_count else "",
-                    "attack_success_rate": (
-                        round(successes / clean_correct, 6)
-                        if blur_count and clean_correct else ""
-                    ),
-                })
+    for method in METHODS:
+        for blur_count in (0, 1, 2):
+            members = groups[(method, blur_count)]
+            evaluated = len(members)
+            confidence_scores = [
+                float(row["mean_character_confidence"])
+                for row in members if row["mean_character_confidence"] != ""
+            ]
+            correct = sum(int(row["exact_match"]) for row in members)
+            abstentions = sum(int(row["abstained"]) for row in members)
+            clean_correct = sum(int(row["clean_exact_match"]) for row in members)
+            successes = sum(row["attack_success"] == 1 for row in members)
+            summary.append({
+                "run_id": run_id, "random_seed": seed,
+                "split": split, "frame_type": frame_type,
+                "blur_kernel": kernel_size, "blur_sigma": sigma,
+                "ocr_model": MODEL_NAME, "method": method, "blur_count": blur_count,
+                "selected_tracks": len(selected_tracks),
+                "failed_tracks": len(failed_tracks),
+                "evaluated_tracks": evaluated,
+                "confidence_scored_tracks": len(confidence_scores),
+                "average_mean_character_confidence": (
+                    round(fmean(confidence_scores), 6) if confidence_scores else ""
+                ),
+                "exact_matches": correct,
+                "exact_match_rate": round(correct / evaluated, 6) if evaluated else "",
+                "abstentions": abstentions,
+                "abstention_rate": round(abstentions / evaluated, 6) if evaluated else "",
+                "clean_correct_tracks": clean_correct,
+                "attack_successes": successes if blur_count else "",
+                "attack_success_rate": (
+                    round(successes / clean_correct, 6)
+                    if blur_count and clean_correct else ""
+                ),
+            })
     return summary
 
 
 def run_batch(
     *, split: str = "validation", frame_type: str = "hr",
     tracks_per_stratum: int | None = None, seed: int = 6494,
-    kernel_size: int = 5, sigma: float = 1.5,
+    kernel_size: int = DEFAULT_KERNEL_SIZE, sigma: float = DEFAULT_SIGMA,
     output_dir: Path = REPO_ROOT / "batch_results",
 ) -> dict[str, Path]:
     """Run and write labeled results, frame scores, summaries, and failures."""
@@ -541,8 +525,8 @@ def main() -> None:
         help="Tracks per resolution/layout group; default: 20 validation or 100 testing; 0 uses all",
     )
     parser.add_argument("--seed", type=int, default=6494)
-    parser.add_argument("--kernel-size", type=int, default=5)
-    parser.add_argument("--sigma", type=float, default=1.5)
+    parser.add_argument("--kernel-size", type=int, default=DEFAULT_KERNEL_SIZE)
+    parser.add_argument("--sigma", type=float, default=DEFAULT_SIGMA)
     parser.add_argument(
         "--output-dir", type=Path, default=REPO_ROOT / "batch_results",
         help="Parent directory for uniquely named run folders",

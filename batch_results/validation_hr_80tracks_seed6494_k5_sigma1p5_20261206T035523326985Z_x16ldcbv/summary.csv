@@ -1,0 +1,7 @@
+run_id,random_seed,split,frame_type,blur_kernel,blur_sigma,ocr_model,method,blur_count,selected_tracks,failed_tracks,evaluated_tracks,confidence_scored_tracks,average_mean_character_confidence,exact_matches,exact_match_rate,abstentions,abstention_rate,clean_correct_tracks,attack_successes,attack_success_rate
+validation_hr_80tracks_seed6494_k5_sigma1p5_20261206T035523326985Z_x16ldcbv,6494,validation,hr,5,1.5,cct-s-v2-global-model,majority_vote,0,80,0,80,76,0.989716,67,0.8375,4,0.05,67,,
+validation_hr_80tracks_seed6494_k5_sigma1p5_20261206T035523326985Z_x16ldcbv,6494,validation,hr,5,1.5,cct-s-v2-global-model,majority_vote,1,80,0,80,71,0.989789,64,0.8,9,0.1125,67,0,0.0
+validation_hr_80tracks_seed6494_k5_sigma1p5_20261206T035523326985Z_x16ldcbv,6494,validation,hr,5,1.5,cct-s-v2-global-model,majority_vote,2,80,0,80,68,0.988595,61,0.7625,12,0.15,67,1,0.014925
+validation_hr_80tracks_seed6494_k5_sigma1p5_20261206T035523326985Z_x16ldcbv,6494,validation,hr,5,1.5,cct-s-v2-global-model,pre_recognition_fusion,0,80,0,80,80,0.98564,64,0.8,0,0.0,64,,
+validation_hr_80tracks_seed6494_k5_sigma1p5_20261206T035523326985Z_x16ldcbv,6494,validation,hr,5,1.5,cct-s-v2-global-model,pre_recognition_fusion,1,80,0,80,80,0.983916,64,0.8,0,0.0,64,1,0.015625
+validation_hr_80tracks_seed6494_k5_sigma1p5_20261206T035523326985Z_x16ldcbv,6494,validation,hr,5,1.5,cct-s-v2-global-model,pre_recognition_fusion,2,80,0,80,80,0.983835,66,0.825,0,0.0,64,2,0.03125

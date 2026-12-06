@@ -20,7 +20,7 @@ BLUR_TESTING_DIR = Path(__file__).resolve().parent
 REPO_ROOT = BLUR_TESTING_DIR.parent
 sys.path.insert(0, str(REPO_ROOT))
 
-from blur import blur_frames
+from blur import DEFAULT_KERNEL_SIZE, DEFAULT_SIGMA, blur_frames
 
 
 DEFAULT_TRACK = (
@@ -67,8 +67,8 @@ def main() -> None:
     parser.add_argument("--track-dir", type=Path, default=DEFAULT_TRACK)
     parser.add_argument("--frame-type", choices=("hr", "lr"), default="hr")
     parser.add_argument("--frame-number", type=int, choices=range(1, 6), default=2)
-    parser.add_argument("--kernel-size", type=int, default=5)
-    parser.add_argument("--sigma", type=float, default=1.5)
+    parser.add_argument("--kernel-size", type=int, default=DEFAULT_KERNEL_SIZE)
+    parser.add_argument("--sigma", type=float, default=DEFAULT_SIGMA)
     parser.add_argument("--output-dir", type=Path, default=BLUR_TESTING_DIR)
     args = parser.parse_args()
 
@@ -89,7 +89,11 @@ def main() -> None:
     )[args.frame_number - 1]
 
     args.output_dir.mkdir(parents=True, exist_ok=True)
-    stem = f"{args.track_dir.name}_{args.frame_type}-{args.frame_number:03d}"
+    sigma_label = f"{args.sigma:g}".replace(".", "p")
+    stem = (
+        f"{args.track_dir.name}_{args.frame_type}-{args.frame_number:03d}"
+        f"_k{args.kernel_size}_s{sigma_label}"
+    )
     before_path = args.output_dir / f"{stem}_before.png"
     after_path = args.output_dir / f"{stem}_after.png"
     comparison_path = args.output_dir / f"{stem}_comparison.png"

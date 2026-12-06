@@ -11,12 +11,17 @@ import cv2
 import numpy as np
 
 
+# Stronger default than the original 5x5, sigma=1.5 pilot blur.
+DEFAULT_KERNEL_SIZE = 9
+DEFAULT_SIGMA = 3.0
+
+
 def blur_frames(
     frames: Sequence[np.ndarray],
     frame_numbers: Iterable[int] = (),
     *,
-    kernel_size: int = 5,
-    sigma: float = 1.5,
+    kernel_size: int = DEFAULT_KERNEL_SIZE,
+    sigma: float = DEFAULT_SIGMA,
 ) -> list[np.ndarray]:
     """Return five frames with Gaussian blur applied to 0, 1, or 2 of them.
 

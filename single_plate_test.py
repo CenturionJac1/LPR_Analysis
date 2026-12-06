@@ -4,7 +4,7 @@ from pathlib import Path
 
 import cv2
 
-from blur import blur_frames
+from blur import DEFAULT_KERNEL_SIZE, DEFAULT_SIGMA, blur_frames
 from check_plate import check_plate
 from fusion import align_frames, fuse_frames
 
@@ -34,7 +34,7 @@ def main() -> None:
     aligned_frames = align_frames(frames)
 
     print(f"Track: {track_dir.relative_to(repo_root)} ({frame_type})")
-    print("Gaussian blur: 5x5 kernel, sigma=1.5")
+    print(f"Gaussian blur: {DEFAULT_KERNEL_SIZE}x{DEFAULT_KERNEL_SIZE} kernel, sigma={DEFAULT_SIGMA:g}")
     for selected in ((), (2,), (2, 4)):
 
         # Blur selected aligned crops, then fuse all five.
