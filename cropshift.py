@@ -4,9 +4,9 @@ Apply a crop-shift to an image by moving the pixels over slightly in a random di
 
 from collections.abc import Iterable, Sequence
 
-import cv2
 import numpy as np
 from PIL import Image
+import random
 
 DEFAULT_SIGMA = 0.05
 
@@ -50,8 +50,13 @@ def crop_shift_frames(
             shift = round(sigma*width)
 
             if (shift > 0):
-                #Shift frame by shift
-                result[:, shift:] = frame[:, :-shift]
-                result[:, :shift] = frame[:, :1]
+                direction = random.choice((-1, 1))
+                
+                if direction == 1:  # Shift right
+                    result[:, shift:] = frame[:, :-shift]
+                    result[:, :shift] = frame[:, :1]
+                else:               # Shift left
+                    result[:, :-shift] = frame[:, shift:]
+                    result[:, -shift:] = frame[:, -1:]
         output.append(result)
     return output
