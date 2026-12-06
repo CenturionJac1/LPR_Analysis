@@ -1,25 +1,28 @@
 """Save before-and-after images for the blur used by the experiment.
 
 From the repository root, run:
-    ./.venv/bin/python test_blur.py
+    ./.venv/bin/python blur_testing/test_blur.py
 
 By default this previews HR frame 2 of plate-000002. The PNGs are written to
-manual_testing/. Use --track-dir, --frame-type, or --frame-number to inspect
+blur_testing/. Use --track-dir, --frame-type, or --frame-number to inspect
 another frame. The comparison image is enlarged with nearest-neighbor scaling
 for viewing; the separate before and after PNGs contain the original pixels.
 """
 
 import argparse
+import sys
 from pathlib import Path
 
 import cv2
 import numpy as np
 
+BLUR_TESTING_DIR = Path(__file__).resolve().parent
+REPO_ROOT = BLUR_TESTING_DIR.parent
+sys.path.insert(0, str(REPO_ROOT))
+
 from blur import blur_frames
 
 
-REPO_ROOT = Path(__file__).resolve().parent
-MANUAL_TESTING_DIR = REPO_ROOT / "manual_testing"
 DEFAULT_TRACK = (
     REPO_ROOT / "UFPR-SR-plates" / "1920_1080" / "brazilian" / "plate-000002"
 )
@@ -66,7 +69,7 @@ def main() -> None:
     parser.add_argument("--frame-number", type=int, choices=range(1, 6), default=2)
     parser.add_argument("--kernel-size", type=int, default=5)
     parser.add_argument("--sigma", type=float, default=1.5)
-    parser.add_argument("--output-dir", type=Path, default=MANUAL_TESTING_DIR)
+    parser.add_argument("--output-dir", type=Path, default=BLUR_TESTING_DIR)
     args = parser.parse_args()
 
     frames = []
