@@ -1,37 +1,43 @@
-"""
-Author: Jacob Fowles and Araum Karimi
-This file contains multi-image fusion methods
+"""Fuse five in-memory plate frames after selected frames have been blurred.
+
+Authors: Jacob Fowles and Araum Karimi.
+
+The input is the uint8 BGR frame list returned by ``blur.blur_frames``. The
+output is a uint8 RGB image for ``check_plate.check_plate``.
 """
 
-from pathlib import Path
+from collections.abc import Sequence
+
 import cv2
 import numpy as np
 
 
-def fuse_frames(track_dir, frame_type):
-    """Fuse five aligned, same-size uint8 plate crops into one image."""
+def fuse_frames(frames: Sequence[np.ndarray]) -> np.ndarray:
+    """Resize five BGR frames to the first frame, then take their pixel median.
 
-    image_paths = [track_dir / f"{frame_type}-{i:03d}.png" for i in range(1, 6)]
+    Resizing makes the arrays the same size; it does not align characters that
+    appear at different positions within the crops.
+    """
+    if len(frames) != 5:
+        raise ValueError("A track must contain exactly five frames")
 
-    frames = []
-    for path in image_paths:
-        frame = cv2.imread(str(path), cv2.IMREAD_COLOR)
-        if frame is None:
-            raise ValueError(f"Could not read image: {path}")
-        frames.append(frame)
+    for number, frame in enumerate(frames, start=1):
+        if (
+            not isinstance(frame, np.ndarray)
+            or frame.dtype != np.uint8
+            or frame.ndim != 3
+            or frame.shape[2] != 3
+            or frame.shape[0] == 0
+            or frame.shape[1] == 0
+        ):
+            raise ValueError(
+                f"Frame {number} must be a nonempty uint8 BGR image with three channels"
+            )
 
-    #Take the height, width of the first frame
     height, width = frames[0].shape[:2]
-
-    #Resize all frames to that height and width
-    resized_frames = []
-    for frame in frames:
-        resized = cv2.resize(frame, (width, height), interpolation=cv2.INTER_LINEAR)
-        resized_frames.append(resized)
-
-    #put all frames on a stack
-    stack = np.stack(resized_frames, axis=0)
-
-    #fuse and return
-    fused = np.median(stack, axis=0).astype(np.uint8)
-    return cv2.cvtColor(fused, cv2.COLOR_BGR2RGB)
+    resized = [
+        cv2.resize(frame, (width, height), interpolation=cv2.INTER_LINEAR)
+        for frame in frames
+    ]
+    fused_bgr = np.median(np.stack(resized, axis=0), axis=0).astype(np.uint8)
+    return cv2.cvtColor(fused_bgr, cv2.COLOR_BGR2RGB)

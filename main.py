@@ -1,12 +1,15 @@
+"""Compare fused OCR results for 0, 1, and 2 blurred frames of one track."""
+
 from pathlib import Path
-from check_plate import check_plate_path, check_plate
+
+import cv2
+
+from blur import blur_frames
+from check_plate import check_plate
 from fusion import fuse_frames
 
 
-# check_plate.py and UFPR-SR-plates are both in the repository root.
 repo_root = Path(__file__).resolve().parent
-
-# DIRECTORY PATH FOR ONE SET OF PLATE IMAGES (5 images)
 track_dir = (
     repo_root
     / "UFPR-SR-plates"
@@ -14,9 +17,30 @@ track_dir = (
     / "brazilian"
     / "plate-000002"
 )
+frame_type = "hr"
 
 
-# check_plate_path(track_dir, "hr")
+def main() -> None:
+    # Load the same five crops once so each condition starts from identical data.
+    frames = []
+    for number in range(1, 6):
+        path = track_dir / f"{frame_type}-{number:03d}.png"
+        frame = cv2.imread(str(path), cv2.IMREAD_COLOR)
+        if frame is None:
+            raise FileNotFoundError(f"Could not read image: {path}")
+        frames.append(frame)
 
-fused_image = fuse_frames(track_dir, "hr")
-check_plate(fused_image)
+    print(f"Track: {track_dir.relative_to(repo_root)} ({frame_type})")
+    print("Gaussian blur: 5x5 kernel, sigma=1.5")
+    for selected in ((), (2,), (2, 4)):
+
+        # Blur before fusion
+        altered_frames = blur_frames(frames, selected)
+        fused_image = fuse_frames(altered_frames)
+        label = ", ".join(str(number) for number in selected) or "none"
+        print(f"\n{len(selected)} blurred frame(s): {label}")
+        check_plate(fused_image)
+
+
+if __name__ == "__main__":
+    main()
