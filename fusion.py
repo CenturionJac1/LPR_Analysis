@@ -86,3 +86,15 @@ def fuse_frames(frames: Sequence[np.ndarray]) -> np.ndarray:
     ]
     fused_bgr = np.median(np.stack(resized, axis=0), axis=0).astype(np.uint8)
     return cv2.cvtColor(fused_bgr, cv2.COLOR_BGR2RGB)
+
+def fuse_frames_mean(frames: Sequence[np.ndarray]) -> np.ndarray:
+    """Take the pixel median of five aligned BGR frames and return RGB."""
+    _validate_frames(frames)
+
+    height, width = frames[0].shape[:2]
+    resized = [
+        cv2.resize(frame, (width, height), interpolation=cv2.INTER_LINEAR)
+        for frame in frames
+    ]
+    fused_bgr = np.rint(np.mean(resized, axis=0)).astype(np.uint8)
+    return cv2.cvtColor(fused_bgr, cv2.COLOR_BGR2RGB)
