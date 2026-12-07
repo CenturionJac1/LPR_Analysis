@@ -1,10 +1,10 @@
-"""Compare per-frame voting and image fusion under 0, 1, and 2 blurred frames.
+"""Compare per-frame voting and fusion under 0, 1, and 2 manipulated frames.
 
 By default, sample 20 validation tracks from each camera-resolution/plate-layout
 group (80 tracks), using the five HR crops per track. Testing defaults to 100
 per group (400 tracks). For each track, draw one
 random frame and then a second distinct frame with a fixed seed. Compare the
-clean, one-blurred, and two-blurred conditions after aligning clean crops once.
+clean, one-manipulated, and two-manipulated conditions after alignment.
 """
 
 from __future__ import annotations
@@ -28,7 +28,9 @@ from typing import Any, Callable
 import cv2
 
 from blur import DEFAULT_KERNEL_SIZE, DEFAULT_SIGMA, blur_frames
+from cropshift import DEFAULT_SIGMA as DEFAULT_SHIFT_FRACTION, crop_shift_frames
 from fusion import align_frames, fuse_frames
+from random_plate import random_plate_image
 
 
 REPO_ROOT = Path(__file__).resolve().parent
@@ -39,7 +41,8 @@ METHODS = ("majority_vote", "pre_recognition_fusion")
 
 RESULT_FIELDS = (
     "run_id", "random_seed", "split", "track", "camera_resolution", "plate_layout", "frame_type",
-    "ground_truth", "blur_count", "blurred_frames", "blur_kernel", "blur_sigma",
+    "ground_truth", "manipulation", "manipulated_count", "manipulated_frames",
+    "blur_kernel", "blur_sigma", "shift_fraction",
     "ocr_model", "method", "prediction_raw", "prediction_normalized",
     "mean_character_confidence", "character_confidences", "vote_support",
     "exact_match", "abstained", "clean_prediction",
@@ -47,21 +50,23 @@ RESULT_FIELDS = (
 )
 FRAME_FIELDS = (
     "run_id", "random_seed", "split", "track", "camera_resolution", "plate_layout", "frame_type",
-    "ground_truth", "blur_count", "blurred_frames", "blur_kernel", "blur_sigma",
-    "ocr_model", "frame_number", "is_blurred",
+    "ground_truth", "manipulation", "manipulated_count", "manipulated_frames",
+    "blur_kernel", "blur_sigma", "shift_fraction",
+    "ocr_model", "frame_number", "is_manipulated",
     "prediction_raw", "prediction_normalized", "mean_character_confidence",
     "character_confidences",
 )
 SUMMARY_FIELDS = (
-    "run_id", "random_seed", "split", "frame_type", "blur_kernel", "blur_sigma",
-    "ocr_model", "method", "blur_count", "selected_tracks", "failed_tracks",
+    "run_id", "random_seed", "split", "frame_type", "manipulation",
+    "blur_kernel", "blur_sigma", "shift_fraction",
+    "ocr_model", "method", "manipulated_count", "selected_tracks", "failed_tracks",
     "evaluated_tracks", "confidence_scored_tracks", "average_mean_character_confidence",
     "exact_matches", "exact_match_rate", "abstentions", "abstention_rate",
     "clean_correct_tracks", "attack_successes", "attack_success_rate",
 )
 FAILURE_FIELDS = (
     "run_id", "random_seed", "split", "track", "camera_resolution", "plate_layout", "frame_type",
-    "ground_truth", "error_type", "error_message",
+    "ground_truth", "manipulation", "error_type", "error_message",
 )
 
 
@@ -204,7 +209,7 @@ def select_tracks(tracks: list[Track], per_stratum: int, seed: int) -> list[Trac
     return sorted(selected, key=lambda track: track.relative_path.as_posix())
 
 
-def blur_conditions(track: Track, frame_type: str, seed: int) -> tuple[tuple[int, ...], ...]:
+def manipulation_conditions(track: Track, frame_type: str, seed: int) -> tuple[tuple[int, ...], ...]:
     """Draw reproducible, nested one- and two-frame conditions per track."""
     rng = random.Random(f"{seed}:{track.relative_path.as_posix()}:{frame_type}")
     first, second = rng.sample(range(1, 6), 2)
@@ -248,7 +253,8 @@ def _score_text(scores: tuple[float, ...]) -> str:
 
 def process_track(
     track: Track,
-    *, ocr: Any, frame_type: str, seed: int, kernel_size: int, sigma: float,
+    *, ocr: Any, frame_type: str, seed: int, manipulation: str,
+    kernel_size: int, sigma: float, shift_fraction: float,
     run_id: str, progress: Callable[[str], None] | None = None,
 ) -> tuple[list[dict[str, object]], list[dict[str, object]]]:
     """Return complete track rows so a failed track never leaves partial data."""
@@ -274,9 +280,13 @@ def process_track(
         "camera_resolution": track.camera_resolution,
         "plate_layout": track.plate_layout, "frame_type": frame_type,
         "ground_truth": track.ground_truth,
+        "manipulation": manipulation,
+        "blur_kernel": kernel_size if manipulation == "blur" else "",
+        "blur_sigma": sigma if manipulation == "blur" else "",
+        "shift_fraction": shift_fraction if manipulation == "crop_shift" else "",
     }
 
-    conditions = blur_conditions(track, frame_type, seed)
+    conditions = manipulation_conditions(track, frame_type, seed)
     if progress is not None:
         progress("OCR on clean frames")
     clean_raw = ocr.run(
@@ -290,49 +300,69 @@ def process_track(
     # Only two individual frames change; cache their OCR results for both
     # perturbed conditions instead of recognizing all five frames three times.
     perturbed_pair = conditions[-1]
-    pair_frames = blur_frames(
-        aligned_frames, perturbed_pair, kernel_size=kernel_size, sigma=sigma
-    )
+    if manipulation == "blur":
+        pair_frames = blur_frames(
+            aligned_frames, perturbed_pair, kernel_size=kernel_size, sigma=sigma
+        )
+    elif manipulation == "crop_shift":
+        pair_frames = crop_shift_frames(
+            aligned_frames, perturbed_pair, sigma=shift_fraction
+        )
+    else:
+        donor_rng = random.Random(
+            f"{seed}:{track.relative_path.as_posix()}:{frame_type}:random_plate"
+        )
+        donor_folder = DATASET_ROOT / track.camera_resolution / track.plate_layout
+        height, width = aligned_frames[0].shape[:2]
+        pair_frames = [frame.copy() for frame in aligned_frames]
+        for number in perturbed_pair:
+            donor = random_plate_image(
+                donor_folder, rng=donor_rng, training_only=True
+            )
+            pair_frames[number - 1] = cv2.resize(
+                donor, (width, height), interpolation=cv2.INTER_LINEAR
+            )
     if progress is not None:
-        progress("OCR on blurred frames")
+        progress("OCR on manipulated frames")
     perturbed_raw = ocr.run(
         [cv2.cvtColor(pair_frames[number - 1], cv2.COLOR_BGR2RGB)
          for number in perturbed_pair],
         return_confidence=True,
     )
     if len(perturbed_raw) != 2:
-        raise RuntimeError(f"Expected two blurred OCR predictions, got {len(perturbed_raw)}")
+        raise RuntimeError(f"Expected two manipulated OCR predictions, got {len(perturbed_raw)}")
     perturbed_predictions = {
         number: from_ocr(prediction)
         for number, prediction in zip(perturbed_pair, perturbed_raw, strict=True)
     }
 
     for selected in conditions:
-        altered = blur_frames(
-            aligned_frames, selected, kernel_size=kernel_size, sigma=sigma
-        )
+        altered = [
+            pair_frames[number - 1] if number in selected
+            else aligned_frames[number - 1]
+            for number in range(1, 6)
+        ]
         frame_predictions = [
             perturbed_predictions[number] if number in selected
             else clean_frame_predictions[number - 1]
             for number in range(1, 6)
         ]
         if progress is not None:
-            progress(f"fused OCR ({len(selected)} blurred)")
+            progress(f"fused OCR ({len(selected)} manipulated)")
         fused_raw = ocr.run(fuse_frames(altered), return_confidence=True)
         if len(fused_raw) != 1:
             raise RuntimeError(f"Expected one fused OCR prediction, got {len(fused_raw)}")
         outputs = method_outputs(frame_predictions, from_ocr(fused_raw[0]))
 
         condition = {
-            "blur_count": len(selected),
-            "blurred_frames": "|".join(str(number) for number in selected),
+            "manipulated_count": len(selected),
+            "manipulated_frames": "|".join(str(number) for number in selected),
         }
         for number, prediction in enumerate(frame_predictions, start=1):
             frame_rows.append({
-                **base, **condition, "blur_kernel": kernel_size,
-                "blur_sigma": sigma, "ocr_model": MODEL_NAME,
+                **base, **condition, "ocr_model": MODEL_NAME,
                 "frame_number": number,
-                "is_blurred": int(number in selected),
+                "is_manipulated": int(number in selected),
                 "prediction_raw": prediction.raw,
                 "prediction_normalized": prediction.normalized,
                 "mean_character_confidence": round(prediction.mean_score, 6),
@@ -353,8 +383,7 @@ def process_track(
                 else int(not abstained and not exact_match)
             )
             result_rows.append({
-                **base, **condition, "blur_kernel": kernel_size,
-                "blur_sigma": sigma, "ocr_model": MODEL_NAME, "method": method,
+                **base, **condition, "ocr_model": MODEL_NAME, "method": method,
                 "prediction_raw": output.prediction.raw,
                 "prediction_normalized": prediction,
                 "mean_character_confidence": round(output.mean_score, 6) if prediction else "",
@@ -370,17 +399,18 @@ def process_track(
 def summarize(
     result_rows: list[dict[str, object]], selected_tracks: list[Track],
     failed_tracks: list[Track], *, run_id: str, split: str, frame_type: str,
-    seed: int, kernel_size: int, sigma: float,
+    seed: int, manipulation: str, kernel_size: int, sigma: float,
+    shift_fraction: float,
 ) -> list[dict[str, object]]:
-    """Return the six overall method-by-blur rows used in the results table."""
+    """Return the six overall method-by-manipulated-count rows."""
     groups: dict[tuple[str, int], list[dict[str, object]]] = defaultdict(list)
     for row in result_rows:
-        groups[(str(row["method"]), int(row["blur_count"]))].append(row)
+        groups[(str(row["method"]), int(row["manipulated_count"]))].append(row)
 
     summary = []
     for method in METHODS:
-        for blur_count in (0, 1, 2):
-            members = groups[(method, blur_count)]
+        for manipulated_count in (0, 1, 2):
+            members = groups[(method, manipulated_count)]
             evaluated = len(members)
             confidence_scores = [
                 float(row["mean_character_confidence"])
@@ -393,8 +423,12 @@ def summarize(
             summary.append({
                 "run_id": run_id, "random_seed": seed,
                 "split": split, "frame_type": frame_type,
-                "blur_kernel": kernel_size, "blur_sigma": sigma,
-                "ocr_model": MODEL_NAME, "method": method, "blur_count": blur_count,
+                "manipulation": manipulation,
+                "blur_kernel": kernel_size if manipulation == "blur" else "",
+                "blur_sigma": sigma if manipulation == "blur" else "",
+                "shift_fraction": shift_fraction if manipulation == "crop_shift" else "",
+                "ocr_model": MODEL_NAME, "method": method,
+                "manipulated_count": manipulated_count,
                 "selected_tracks": len(selected_tracks),
                 "failed_tracks": len(failed_tracks),
                 "evaluated_tracks": evaluated,
@@ -407,10 +441,10 @@ def summarize(
                 "abstentions": abstentions,
                 "abstention_rate": round(abstentions / evaluated, 6) if evaluated else "",
                 "clean_correct_tracks": clean_correct,
-                "attack_successes": successes if blur_count else "",
+                "attack_successes": successes if manipulated_count else "",
                 "attack_success_rate": (
                     round(successes / clean_correct, 6)
-                    if blur_count and clean_correct else ""
+                    if manipulated_count and clean_correct else ""
                 ),
             })
     return summary
@@ -419,7 +453,9 @@ def summarize(
 def run_batch(
     *, split: str = "validation", frame_type: str = "hr",
     tracks_per_stratum: int | None = None, seed: int = 6494,
+    manipulation: str = "blur",
     kernel_size: int = DEFAULT_KERNEL_SIZE, sigma: float = DEFAULT_SIGMA,
+    shift_fraction: float = DEFAULT_SHIFT_FRACTION,
     output_dir: Path = REPO_ROOT / "batch_results",
 ) -> dict[str, Path]:
     """Run and write labeled results, frame scores, summaries, and failures."""
@@ -427,8 +463,12 @@ def run_batch(
         raise ValueError("split must be testing or validation")
     if frame_type not in {"hr", "lr"}:
         raise ValueError("frame_type must be hr or lr")
+    if manipulation not in {"blur", "crop_shift", "random_plate"}:
+        raise ValueError("manipulation must be blur, crop_shift, or random_plate")
     if kernel_size < 1 or kernel_size % 2 == 0 or not math.isfinite(sigma) or sigma <= 0:
         raise ValueError("Use a positive odd blur kernel and positive sigma")
+    if not math.isfinite(shift_fraction) or not 0 < shift_fraction < 1:
+        raise ValueError("shift_fraction must be between 0 and 1")
     if tracks_per_stratum is None:
         tracks_per_stratum = 20 if split == "validation" else 100
     tracks = select_tracks(read_tracks(SPLIT_FILE, split), tracks_per_stratum, seed)
@@ -440,9 +480,15 @@ def run_batch(
     ocr = LicensePlateRecognizer(MODEL_NAME, device="cpu")
     print("OCR model ready.", flush=True)
     sigma_label = f"{sigma:g}".replace(".", "p")
+    shift_label = f"{shift_fraction:g}".replace(".", "p")
+    manipulation_label = {
+        "blur": f"k{kernel_size}_sigma{sigma_label}",
+        "crop_shift": f"crop_shift_frac{shift_label}",
+        "random_plate": "random_plate_lr_training",
+    }[manipulation]
     run_prefix = (
         f"{split}_{frame_type}_{len(tracks)}tracks_seed{seed}_"
-        f"k{kernel_size}_sigma{sigma_label}_"
+        f"{manipulation_label}_"
         f"{datetime.now(timezone.utc):%Y%m%dT%H%M%S%fZ}"
     )
     output_dir = Path(output_dir)
@@ -478,7 +524,8 @@ def run_batch(
             try:
                 track_results, track_frames = process_track(
                     track, ocr=ocr, frame_type=frame_type, seed=seed,
-                    kernel_size=kernel_size, sigma=sigma, run_id=run_id,
+                    manipulation=manipulation, kernel_size=kernel_size,
+                    sigma=sigma, shift_fraction=shift_fraction, run_id=run_id,
                     progress=report,
                 )
             except Exception as exc:
@@ -490,6 +537,7 @@ def run_batch(
                     "camera_resolution": track.camera_resolution,
                     "plate_layout": track.plate_layout, "frame_type": frame_type,
                     "ground_truth": track.ground_truth,
+                    "manipulation": manipulation,
                     "error_type": type(exc).__name__, "error_message": str(exc),
                 })
             else:
@@ -507,7 +555,8 @@ def run_batch(
     summary_rows = summarize(
         result_rows, tracks, failed_tracks, run_id=run_id,
         split=split, frame_type=frame_type, seed=seed,
-        kernel_size=kernel_size, sigma=sigma,
+        manipulation=manipulation, kernel_size=kernel_size, sigma=sigma,
+        shift_fraction=shift_fraction,
     )
     with paths["summary"].open("w", newline="", encoding="utf-8") as summary_file:
         summary_writer = csv.DictWriter(summary_file, fieldnames=SUMMARY_FIELDS)
@@ -525,8 +574,15 @@ def main() -> None:
         help="Tracks per resolution/layout group; default: 20 validation or 100 testing; 0 uses all",
     )
     parser.add_argument("--seed", type=int, default=6494)
+    parser.add_argument(
+        "--manipulation", choices=("blur", "crop_shift", "random_plate"), default="blur",
+    )
     parser.add_argument("--kernel-size", type=int, default=DEFAULT_KERNEL_SIZE)
     parser.add_argument("--sigma", type=float, default=DEFAULT_SIGMA)
+    parser.add_argument(
+        "--shift-fraction", type=float, default=DEFAULT_SHIFT_FRACTION,
+        help=f"Fraction of image width to shift in crop_shift runs (default: {DEFAULT_SHIFT_FRACTION:g})",
+    )
     parser.add_argument(
         "--output-dir", type=Path, default=REPO_ROOT / "batch_results",
         help="Parent directory for uniquely named run folders",
@@ -535,7 +591,9 @@ def main() -> None:
     paths = run_batch(
         split=args.split, frame_type=args.frame_type,
         tracks_per_stratum=args.tracks_per_stratum, seed=args.seed,
-        kernel_size=args.kernel_size, sigma=args.sigma, output_dir=args.output_dir,
+        manipulation=args.manipulation, kernel_size=args.kernel_size,
+        sigma=args.sigma, shift_fraction=args.shift_fraction,
+        output_dir=args.output_dir,
     )
     for label, path in paths.items():
         print(f"{label}: {path}")

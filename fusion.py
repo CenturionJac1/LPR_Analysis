@@ -1,8 +1,8 @@
-"""Align and fuse five in-memory plate frames after selected frames are blurred.
+"""Align and fuse five in-memory plate frames after selected manipulation.
 
 Authors: Jacob Fowles and Araum Karimi.
 
-The input is the uint8 BGR frame list returned by ``blur.blur_frames``.
+The input is a list of five uint8 BGR frames.
 ``align_frames`` returns BGR frames; ``fuse_frames`` returns a uint8 RGB image
 for ``check_plate.check_plate``.
 """
