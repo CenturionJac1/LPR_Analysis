@@ -9,7 +9,7 @@ from PIL import Image
 import random
 
 DEFAULT_SIGMA = 0.05
-
+direction = 1
 
 def crop_shift_frames(
     frames: Sequence[np.ndarray],
@@ -50,7 +50,7 @@ def crop_shift_frames(
             shift = round(sigma*width)
 
             if (shift > 0):
-                direction = random.choice((-1, 1))
+                direction = direction * -1
                 
                 if direction == 1:  # Shift right
                     result[:, shift:] = frame[:, :-shift]
