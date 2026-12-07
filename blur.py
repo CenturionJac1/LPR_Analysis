@@ -23,7 +23,7 @@ def blur_frames(
     kernel_size: int = DEFAULT_KERNEL_SIZE,
     sigma: float = DEFAULT_SIGMA,
 ) -> list[np.ndarray]:
-    """Return five frames with Gaussian blur applied to 0, 1, or 2 of them.
+    """Return five frames with Gaussian blur applied to up to three of them.
 
     Args:
         frames: Five uint8 BGR images, ordered by frame number.
@@ -38,8 +38,8 @@ def blur_frames(
         raise ValueError("A track must contain exactly five frames")
 
     selected = tuple(frame_numbers)
-    if len(selected) > 2 or len(set(selected)) != len(selected):
-        raise ValueError("Select zero, one, or two distinct frame numbers")
+    if len(selected) > 3 or len(set(selected)) != len(selected):
+        raise ValueError("Select zero to three distinct frame numbers")
     if any(type(number) is not int or number not in range(1, 6) for number in selected):
         raise ValueError("Frame numbers must be integers from 1 through 5")
     if type(kernel_size) is not int or kernel_size < 1 or kernel_size % 2 == 0:

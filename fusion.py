@@ -3,8 +3,8 @@
 Authors: Jacob Fowles and Araum Karimi.
 
 The input is a list of five uint8 BGR frames.
-``align_frames`` returns BGR frames; ``fuse_frames`` returns a uint8 RGB image
-for ``check_plate.check_plate``.
+``align_frames`` returns BGR frames; both fusion functions return a uint8 RGB
+image for ``check_plate.check_plate``.
 """
 
 from collections.abc import Sequence
@@ -87,8 +87,9 @@ def fuse_frames(frames: Sequence[np.ndarray]) -> np.ndarray:
     fused_bgr = np.median(np.stack(resized, axis=0), axis=0).astype(np.uint8)
     return cv2.cvtColor(fused_bgr, cv2.COLOR_BGR2RGB)
 
+
 def fuse_frames_mean(frames: Sequence[np.ndarray]) -> np.ndarray:
-    """Take the pixel median of five aligned BGR frames and return RGB."""
+    """Take the pixel mean of five aligned BGR frames and return RGB."""
     _validate_frames(frames)
 
     height, width = frames[0].shape[:2]

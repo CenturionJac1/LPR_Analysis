@@ -4,7 +4,7 @@ from collections.abc import Iterable, Sequence
 
 import numpy as np
 
-DEFAULT_SIGMA = 0.05
+DEFAULT_SIGMA = 0.1
 
 
 def crop_shift_frames(
@@ -13,23 +13,23 @@ def crop_shift_frames(
     *,
     sigma: float = DEFAULT_SIGMA,
 ) -> list[np.ndarray]:
-    """Return five frames with crop shift applied to 0, 1, or 2 of them.
+    """Return five frames with crop shift applied to up to three of them.
 
     Args:
         frames: Five uint8 BGR images, ordered by frame number.
         frame_numbers: Which frames to shift, numbered 1 through 5.
         sigma: Fraction of the image width to shift.
 
-    The lower-numbered selected frame shifts left; the higher-numbered one
-    shifts right. Unselected frames are copied so callers can safely process
-    the returned list without changing the clean control frames.
+    Selected frames shift left, right, left in frame-number order. Unselected
+    frames are copied so callers can safely process the returned list without
+    changing the clean control frames.
     """
     selected = set(frame_numbers)
 
     if len(frames) != 5:
         raise ValueError("crop_shift_frames takes only arrays with 5 frames")
-    if len(selected) > 2:
-        raise ValueError("Invalid selected, select 0-2 frames")
+    if len(selected) > 3:
+        raise ValueError("Select zero to three frame numbers")
     if any(number not in range(1, 6) for number in selected):
         raise ValueError("Frame numbers must be between 1 and 5.")
     if not 0 <= sigma < 1:

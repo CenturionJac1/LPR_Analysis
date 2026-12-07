@@ -4,9 +4,9 @@ From the repository root, run:
     ./.venv/bin/python shift_testing/test_shift.py
 
 The default uses the five HR crops of plate-000002, the current shift fraction,
-and seed 6494. With no --shift-frames argument, it selects the same frame
-numbers that a batch would select for this track. Selected frames shift in
-opposite directions, following the updated cropshift.py behavior.
+and seed 6494. This previews the 0/1/2-frame setting of the batch runner
+(--max-manipulated-frames 2). With no --shift-frames argument, it selects the
+same frame numbers. Selected frames shift in opposite directions.
 Images are aligned before shifting, as in batch_runner.py. Comparison PNGs
 enlarge pixels with nearest-neighbor scaling only for viewing.
 """

@@ -9,25 +9,31 @@ UFPR-SR-plates/split.txt.
 
 Run blur with `./.venv/bin/python main.py` (default: 9x9 Gaussian kernel,
 sigma = 3). Use `--kernel-size 5 --sigma 1.5` for the earlier mild blur.
-Run crop shift with `./.venv/bin/python main.py --manipulation crop_shift`
-(default shift: 5% of image width). Use `--shift-fraction 0.2`,
-`--shift-fraction 0.175`, or `--shift-fraction 0.1` to repeat earlier strengths.
+Run crop shift with `./.venv/bin/python main.py --effects shift`
+(default shift: 10% of image width). Set `--shift-fraction` to change it.
+Use `--fusion-method mean` to average the aligned frames pixel by pixel before
+OCR. The default is `--fusion-method median`. Voting is unaffected by this
+option. The run folder and CSVs record which fusion method was selected.
 Run random plate replacement with
-`./.venv/bin/python main.py --manipulation random_plate`. This draws LR donor
+`./.venv/bin/python main.py --effects random`. This draws LR donor
 crops from training tracks with the same camera resolution and plate layout,
 resizes them to the aligned target frame dimensions, and replaces the selected
 frames. The donor draws are reproducible from the run seed.
+Combine effects with `--effects blur shift random` (or a comma-separated list).
+Use `--max-manipulated-frames 1`, `2`, or `3` to choose the largest condition;
+the default is 3. The older `--manipulation` option still accepts one effect.
 
-For every track, the runner compares the same five aligned images under three
-conditions: 0 manipulated frames (clean control), 1 manipulated frame, and
-2 manipulated frames. The two-frame condition includes the frame changed in
-the one-frame condition. Frame choices are randomized separately for each
-track but reproducible with the same seed. Manipulations are applied after
-alignment. For each track's drawn pair, crop shift moves the lower-numbered
-frame left and the higher-numbered frame right by the chosen fraction of image
-width, repeating edge pixels. The one-frame condition reuses that frame's
-shift from the pair. Fusion takes the pixel
-median of all five frames, then sends that image to OCR.
+For every track, the runner compares the same five aligned images under 0, 1,
+2, and 3 altered-frame conditions by default. Frame selections are nested:
+the two-frame condition contains the one-frame selection, and the three-frame
+condition contains both. Frame choices are randomized per track but repeat
+with the same seed. Every selected effect is applied to every altered frame,
+in the fixed order random plate replacement, blur, then crop shift. This
+ensures the selected effects are identical across the nested conditions.
+Crop shift alternates left, right, left in frame-number order across the
+selected set; each frame keeps its computed shift within a run. Fusion takes
+the selected pixel median or mean of all five frames, then sends that image
+to OCR.
 
 The current runner reports two methods:
   majority_vote          Use a plate text only if at least 3 of 5 frame OCR
@@ -45,15 +51,17 @@ comparing older crop-shift runs with new ones.
 FILES IN EACH RUN FOLDER
 ------------------------
 summary.csv
-  Start here. The current runner writes exactly six rows: majority_vote and
-  pre_recognition_fusion at 0, 1, and 2 manipulated frames. Each row summarizes
-  all selected tracks. Rates are fractions (0.825 means 82.5%).
+  Start here. By default, the runner writes eight rows: majority_vote and
+  pre_recognition_fusion at 0, 1, 2, and 3 altered frames. A smaller maximum
+  writes two rows per condition. Each row summarizes all selected tracks.
+  Rates are fractions (0.825 means 82.5%).
 
-  manipulation           blur, crop_shift, or random_plate.
-  manipulated_count      Number of changed frames per track: 0, 1, or 2.
+  manipulation           Selected effects joined with +, in application order.
+  fusion_method          Pixel aggregation used for fusion: median or mean.
+  manipulated_count      Number of changed frames per track: 0 through the max.
   blur_kernel / blur_sigma
-                         Filled only for blur runs.
-  shift_fraction         Filled only for crop-shift runs (0.2 means 20%).
+                         Filled when blur is selected.
+  shift_fraction         Filled when crop shift is selected (0.2 means 20%).
 
   selected_tracks        Tracks chosen for this run.
   failed_tracks          Selected tracks that could not be processed.
@@ -77,8 +85,8 @@ summary.csv
                          attack successes.
 
 results.csv
-  One row per track x manipulated count x method (normally 6 rows per track).
-  Compare rows with the same "track" and "method" across counts 0, 1, 2.
+  One row per track x manipulated count x method (normally 8 rows per track).
+  Compare rows with the same "track" and "method" across counts 0, 1, 2, 3.
   "manipulated_frames" lists 1-based image numbers separated by |, e.g. 2|4.
   "prediction_raw" is the OCR output; "prediction_normalized" removes case,
   spaces, and punctuation before comparison with "ground_truth".
@@ -92,10 +100,10 @@ results.csv
   want to analyze those subgroups.
 
 frames.csv
-  One row per image x track x manipulated count (normally 15 per track).
+  One row per image x track x manipulated count (normally 20 per track).
   Use "frame_number" and "is_manipulated" to see which images changed.
   "character_confidences" is a JSON list of OCR character scores, and
-  "mean_character_confidence" is their average. Unblurred frame predictions
+  "mean_character_confidence" is their average. Unchanged frame predictions
   can repeat across conditions because those images are unchanged. This file
   contains individual-frame OCR, not the fused-image prediction; find the
   latter in results.csv under pre_recognition_fusion.
@@ -107,9 +115,9 @@ failures.csv
 
 HOW TO COMPARE CONDITIONS
 -------------------------
-Compare each method's three rows in summary.csv across manipulated_count 0, 1,
-and 2. Compare blur and crop-shift runs only when they use the same track seed,
-frame type, and split.
+Compare each method's rows in summary.csv across manipulated_count 0 through
+the selected maximum. Compare runs only when they use the same track seed,
+frame type, split, and maximum altered-frame count.
 Inspect both accuracy and abstention: a lower exact-match rate
 may reflect more abstentions rather than more wrong plate readings. Accuracy
 can also rise under manipulation even if some originally correct tracks become wrong;

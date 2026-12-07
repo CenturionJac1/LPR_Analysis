@@ -4,8 +4,9 @@ From the repository root, run:
     ./.venv/bin/python random_plate_testing/test_random_plate.py
 
 The default track is the same one used by shift_testing/test_shift.py. This
-tester uses the batch runner's frame selection and donor seed. Donors are LR
-crops from training tracks with the same resolution and plate layout. Images
+tester previews the runner's first two altered-frame conditions using its
+frame selection and donor seed. Donors are LR crops from training tracks with
+the same resolution and plate layout. Images
 are aligned before replacement; the comparison PNGs enlarge them only for
 viewing.
 """
@@ -115,7 +116,9 @@ def main() -> None:
         camera_resolution=relative_path.parts[0], plate_layout=relative_path.parts[1],
     )
     if args.swap_frames is None:
-        _, one, pair = manipulation_conditions(track, args.frame_type, args.seed)
+        _, one, pair = manipulation_conditions(
+            track, args.frame_type, args.seed, max_manipulated_frames=2
+        )
         first = one[0]
     else:
         first, second = args.swap_frames
